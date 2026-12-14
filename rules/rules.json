@@ -1,7 +1,7 @@
 {
-  "schemaVersion": 1,
-  "hide": {
-    "hideVideoOnlyMembers": [
+  schemaVersion: 1,
+  hide: {
+    hideVideoOnlyMembers: [
       "ytd-rich-item-renderer:has(.ytBadgeShapeMembership)",
       "ytd-rich-item-renderer:has(.yt-badge-shape--membership)",
       "ytd-rich-item-renderer:has(.badge-style-type-members-only)",
@@ -31,9 +31,9 @@
       "ytd-rich-grid-media:has(.yt-badge-shape--membership)",
       "ytd-rich-grid-media:has(.badge-style-type-members-only)",
       "ytd-rich-grid-media:has(.yt-badge-shape--commerce .yt-badge-shape__icon)",
-      "ytd-rich-grid-media:has(.ytBadgeShapeCommerce .ytBadgeShapeIcon)"
+      "ytd-rich-grid-media:has(.ytBadgeShapeCommerce .ytBadgeShapeIcon)",
     ],
-    "hideSurveys": [
+    hideSurveys: [
       ".ytSlimlineSurveyViewModelContainer",
       "yt-slimline-survey-view-model",
       "lockup-attachments-view-model",
@@ -59,22 +59,22 @@
       ".ytd-feedback-survey-renderer",
       "ytd-feedback-survey-renderer",
       "ytd-shelf-renderer:has(.ytd-inline-survey-renderer)",
-      "ytd-rich-section-renderer:has(.ytd-inline-survey-renderer)"
+      "ytd-rich-section-renderer:has(.ytd-inline-survey-renderer)",
     ],
-    "hideChannelMembers": [
+    hideChannelMembers: [
       "ytd-recognition-shelf-renderer",
-      "a[href*=\"youtube.com/channel_memberships\"]",
-      "ytm-badge[data-type=\"BADGE_STYLE_TYPE_MEMBERS_ONLY\"]",
-      "a[href*=\"/channel_memberships\"]"
+      'a[href*="youtube.com/channel_memberships"]',
+      'ytm-badge[data-type="BADGE_STYLE_TYPE_MEMBERS_ONLY"]',
+      'a[href*="/channel_memberships"]',
     ],
-    "hideYoutubePremiumVideos": [],
-    "hideOverlaysThumbnails": [
+    hideYoutubePremiumVideos: [],
+    hideOverlaysThumbnails: [
       "#overlays.ytd-thumbnail",
-      "#mouseover-overlay.ytd-thumbnail"
+      "#mouseover-overlay.ytd-thumbnail",
     ],
-    "hideMoviePromos": [
-      "ytd-shelf-renderer:has(a[href*=\"/feed/storefront\"])",
-      "ytd-rich-section-renderer:has(a[href*=\"/feed/storefront\"])",
+    hideMoviePromos: [
+      'ytd-shelf-renderer:has(a[href*="/feed/storefront"])',
+      'ytd-rich-section-renderer:has(a[href*="/feed/storefront"])',
       "ytd-movie-punch-metadata-header",
       "ytd-movie-punch-metadata-html",
       ".ytd-movie-punch-metadata-header",
@@ -85,90 +85,90 @@
       "ytd-grid-movie-renderer",
       "ytd-shelf-renderer ytd-universal-watch-card-renderer:not(.ytd-secondary-search-container-renderer)",
       "ytd-rich-section-renderer ytd-universal-watch-card-renderer:not(.ytd-secondary-search-container-renderer)",
-      "grid-shelf-view-model ytd-universal-watch-card-renderer:not(.ytd-secondary-search-container-renderer)"
+      "grid-shelf-view-model ytd-universal-watch-card-renderer:not(.ytd-secondary-search-container-renderer)",
     ],
-    "hideShortsDescriptions": [
+    hideShortsDescriptions: [
       "#description yt-horizontal-list-renderer[override-arrow-position-for-shorts]",
       "#description ytd-rich-section-renderer:has(ytd-rich-shelf-renderer)",
       "#description ytd-rich-shelf-renderer",
       "#description ytd-reel-shelf-renderer",
-      "#description ytd-shelf-renderer"
+      "#description ytd-shelf-renderer",
     ],
-    "hideShortsFeed": [
-      "ytd-browse[page-subtype=\"home\"] ytd-rich-section-renderer:has(ytd-rich-shelf-renderer)",
-      "ytd-browse[page-subtype=\"home\"] ytd-rich-shelf-renderer",
-      "ytd-browse[page-subtype=\"home\"] ytd-video-renderer:has(a[href*=\"/shorts/\"])",
-      "ytd-browse[page-subtype=\"home\"] ytm-shorts-lockup-view-model",
-      "ytd-browse[page-subtype=\"home\"] ytm-shorts-lockup-view-model-v2",
-      "ytd-browse[page-subtype=\"home\"] ytd-shelf-renderer:has(a[href*=\"/shorts/\"])",
-      "ytd-browse[page-subtype=\"home\"] grid-shelf-view-model",
-      "ytd-browse[page-subtype=\"home\"] yt-horizontal-list-renderer:has(a[href*=\"/shorts/\"])",
-      "ytd-browse[page-subtype=\"home\"] ytd-rich-section-renderer:has(a[href*=\"/shorts/\"])",
-      "ytd-browse[page-subtype=\"home\"] ytd-reel-shelf-renderer",
-      "ytd-browse[page-subtype=\"home\"] [is-shorts]",
-      "ytd-browse[page-subtype=\"home\"] [is-shorts-content]",
-      "ytd-mini-guide-entry-renderer[aria-label=\"Shorts\"]",
-      ".ytd-mini-guide-entry-renderer[title=\"Shorts\"]",
-      ".ytd-guide-entry-renderer[title=\"Shorts\"]"
+    hideShortsFeed: [
+      'ytd-browse[page-subtype="home"] ytd-rich-section-renderer:has(ytd-rich-shelf-renderer)',
+      'ytd-browse[page-subtype="home"] ytd-rich-shelf-renderer',
+      'ytd-browse[page-subtype="home"] ytd-video-renderer:has(a[href*="/shorts/"])',
+      'ytd-browse[page-subtype="home"] ytm-shorts-lockup-view-model',
+      'ytd-browse[page-subtype="home"] ytm-shorts-lockup-view-model-v2',
+      'ytd-browse[page-subtype="home"] ytd-shelf-renderer:has(a[href*="/shorts/"])',
+      'ytd-browse[page-subtype="home"] grid-shelf-view-model',
+      'ytd-browse[page-subtype="home"] yt-horizontal-list-renderer:has(a[href*="/shorts/"])',
+      'ytd-browse[page-subtype="home"] ytd-rich-section-renderer:has(a[href*="/shorts/"])',
+      'ytd-browse[page-subtype="home"] ytd-reel-shelf-renderer',
+      'ytd-browse[page-subtype="home"] [is-shorts]',
+      'ytd-browse[page-subtype="home"] [is-shorts-content]',
+      'ytd-mini-guide-entry-renderer[aria-label="Shorts"]',
+      '.ytd-mini-guide-entry-renderer[title="Shorts"]',
+      '.ytd-guide-entry-renderer[title="Shorts"]',
     ],
-    "hideExploreThemes": [
+    hideExploreThemes: [
       "ytd-shelf-renderer:has(ytd-chips-shelf-with-video-shelf-renderer)",
       "ytd-rich-section-renderer:has(ytd-chips-shelf-with-video-shelf-renderer)",
-      "ytm-shelf-renderer:has(ytd-chips-shelf-with-video-shelf-renderer)"
+      "ytm-shelf-renderer:has(ytd-chips-shelf-with-video-shelf-renderer)",
     ],
-    "hideShortsChannelPage": [
-      "ytd-item-section-renderer[page-subtype=\"channels\"] yt-horizontal-list-renderer[override-arrow-position-for-shorts]",
-      "ytd-item-section-renderer[page-subtype=\"channels\"] ytd-reel-shelf-renderer",
-      "ytd-item-section-renderer[page-subtype=\"channels\"] yt-tab-shape[tab-title=\"Shorts\"]",
-      "ytd-item-section-renderer[page-subtype=\"channels\"] ytd-rich-section-renderer:has(ytd-rich-shelf-renderer)",
-      "ytd-item-section-renderer[page-subtype=\"channels\"] ytd-rich-shelf-renderer",
-      "ytd-item-section-renderer[page-subtype=\"channels\"] ytm-shorts-lockup-view-model",
-      "ytd-item-section-renderer[page-subtype=\"channels\"] ytm-shorts-lockup-view-model-v2",
-      "ytd-item-section-renderer[page-subtype=\"channels\"]:has(a[href*=\"/shorts/\"])",
-      "ytd-item-section-renderer[page-subtype=\"channels\"] ytd-video-renderer:has(a[href*=\"/shorts/\"])",
-      "ytd-item-section-renderer[page-subtype=\"channels\"] ytd-shelf-renderer:has(a[href*=\"/shorts/\"])",
-      "ytd-item-section-renderer[page-subtype=\"channels\"] grid-shelf-view-model",
-      "ytd-item-section-renderer[page-subtype=\"channels\"] yt-horizontal-list-renderer:has(a[href*=\"/shorts/\"])",
-      "ytd-item-section-renderer[page-subtype=\"channels\"] ytd-compact-video-renderer:has(a[href*=\"/shorts/\"])",
-      "ytd-item-section-renderer[page-subtype=\"channels\"] ytd-rich-section-renderer:has(a[href*=\"/shorts/\"])",
-      "ytd-item-section-renderer[page-subtype=\"channels\"] [is-shorts]",
-      "ytd-item-section-renderer[page-subtype=\"channels\"]:has([is-shorts])",
-      "ytd-item-section-renderer[page-subtype=\"channels\"]:has([is-shorts-content])",
-      "ytd-item-section-renderer[page-subtype=\"channels\"] [is-shorts-content]"
+    hideShortsChannelPage: [
+      'ytd-item-section-renderer[page-subtype="channels"] yt-horizontal-list-renderer[override-arrow-position-for-shorts]',
+      'ytd-item-section-renderer[page-subtype="channels"] ytd-reel-shelf-renderer',
+      'ytd-item-section-renderer[page-subtype="channels"] yt-tab-shape[tab-title="Shorts"]',
+      'ytd-item-section-renderer[page-subtype="channels"] ytd-rich-section-renderer:has(ytd-rich-shelf-renderer)',
+      'ytd-item-section-renderer[page-subtype="channels"] ytd-rich-shelf-renderer',
+      'ytd-item-section-renderer[page-subtype="channels"] ytm-shorts-lockup-view-model',
+      'ytd-item-section-renderer[page-subtype="channels"] ytm-shorts-lockup-view-model-v2',
+      'ytd-item-section-renderer[page-subtype="channels"]:has(a[href*="/shorts/"])',
+      'ytd-item-section-renderer[page-subtype="channels"] ytd-video-renderer:has(a[href*="/shorts/"])',
+      'ytd-item-section-renderer[page-subtype="channels"] ytd-shelf-renderer:has(a[href*="/shorts/"])',
+      'ytd-item-section-renderer[page-subtype="channels"] grid-shelf-view-model',
+      'ytd-item-section-renderer[page-subtype="channels"] yt-horizontal-list-renderer:has(a[href*="/shorts/"])',
+      'ytd-item-section-renderer[page-subtype="channels"] ytd-compact-video-renderer:has(a[href*="/shorts/"])',
+      'ytd-item-section-renderer[page-subtype="channels"] ytd-rich-section-renderer:has(a[href*="/shorts/"])',
+      'ytd-item-section-renderer[page-subtype="channels"] [is-shorts]',
+      'ytd-item-section-renderer[page-subtype="channels"]:has([is-shorts])',
+      'ytd-item-section-renderer[page-subtype="channels"]:has([is-shorts-content])',
+      'ytd-item-section-renderer[page-subtype="channels"] [is-shorts-content]',
     ],
-    "hideShortsHistory": [
-      "ytd-browse[page-subtype=\"history\"] yt-horizontal-list-renderer[override-arrow-position-for-shorts]",
-      "ytd-browse[page-subtype=\"history\"] ytd-reel-shelf-renderer",
-      "ytd-browse[page-subtype=\"history\"] ytd-rich-section-renderer:has(ytd-rich-shelf-renderer)",
-      "ytd-browse[page-subtype=\"history\"] ytd-rich-shelf-renderer",
-      "ytd-browse[page-subtype=\"history\"] ytm-shorts-lockup-view-model",
-      "ytd-browse[page-subtype=\"history\"] ytm-shorts-lockup-view-model-v2",
-      "ytd-browse[page-subtype=\"history\"] ytd-video-renderer:has(a[href*=\"/shorts/\"])",
-      "ytd-browse[page-subtype=\"history\"] ytd-shelf-renderer:has(a[href*=\"/shorts/\"])",
-      "ytd-browse[page-subtype=\"history\"] grid-shelf-view-model",
-      "ytd-browse[page-subtype=\"history\"] yt-horizontal-list-renderer:has(a[href*=\"/shorts/\"])",
-      "ytd-browse[page-subtype=\"history\"] ytd-compact-video-renderer:has(a[href*=\"/shorts/\"])",
-      "ytd-browse[page-subtype=\"history\"] ytd-rich-section-renderer:has(a[href*=\"/shorts/\"])",
-      "ytd-browse[page-subtype=\"history\"] [is-shorts]",
-      "ytd-browse[page-subtype=\"history\"] [is-shorts-content]"
+    hideShortsHistory: [
+      'ytd-browse[page-subtype="history"] yt-horizontal-list-renderer[override-arrow-position-for-shorts]',
+      'ytd-browse[page-subtype="history"] ytd-reel-shelf-renderer',
+      'ytd-browse[page-subtype="history"] ytd-rich-section-renderer:has(ytd-rich-shelf-renderer)',
+      'ytd-browse[page-subtype="history"] ytd-rich-shelf-renderer',
+      'ytd-browse[page-subtype="history"] ytm-shorts-lockup-view-model',
+      'ytd-browse[page-subtype="history"] ytm-shorts-lockup-view-model-v2',
+      'ytd-browse[page-subtype="history"] ytd-video-renderer:has(a[href*="/shorts/"])',
+      'ytd-browse[page-subtype="history"] ytd-shelf-renderer:has(a[href*="/shorts/"])',
+      'ytd-browse[page-subtype="history"] grid-shelf-view-model',
+      'ytd-browse[page-subtype="history"] yt-horizontal-list-renderer:has(a[href*="/shorts/"])',
+      'ytd-browse[page-subtype="history"] ytd-compact-video-renderer:has(a[href*="/shorts/"])',
+      'ytd-browse[page-subtype="history"] ytd-rich-section-renderer:has(a[href*="/shorts/"])',
+      'ytd-browse[page-subtype="history"] [is-shorts]',
+      'ytd-browse[page-subtype="history"] [is-shorts-content]',
     ],
-    "hideShortsSearch": [
+    hideShortsSearch: [
       "ytd-search ytd-rich-section-renderer:has(ytd-rich-shelf-renderer)",
       "ytd-search ytd-rich-shelf-renderer",
       "ytd-search ytm-shorts-lockup-view-model",
       "ytd-search ytm-shorts-lockup-view-model-v2",
-      "ytd-search ytd-video-renderer:has(a[href*=\"/shorts/\"])",
-      "ytd-search ytd-shelf-renderer:has(a[href*=\"/shorts/\"])",
+      'ytd-search ytd-video-renderer:has(a[href*="/shorts/"])',
+      'ytd-search ytd-shelf-renderer:has(a[href*="/shorts/"])',
       "ytd-search grid-shelf-view-model",
-      "ytd-search yt-horizontal-list-renderer:has(a[href*=\"/shorts/\"])",
-      "ytd-search ytd-compact-video-renderer:has(a[href*=\"/shorts/\"])",
-      "ytd-search ytd-rich-section-renderer:has(a[href*=\"/shorts/\"])",
+      'ytd-search yt-horizontal-list-renderer:has(a[href*="/shorts/"])',
+      'ytd-search ytd-compact-video-renderer:has(a[href*="/shorts/"])',
+      'ytd-search ytd-rich-section-renderer:has(a[href*="/shorts/"])',
       "ytd-search ytd-reel-shelf-renderer",
       "ytd-search [is-shorts]",
       "ytd-search [is-shorts-content]",
-      ".ytd-mini-guide-entry-renderer[title^=\"Shorts\"]"
+      '.ytd-mini-guide-entry-renderer[title^="Shorts"]',
     ],
-    "hideAllShorts": [
+    hideAllShorts: [
       "#shorts-inner-container",
       "yt-horizontal-list-renderer[override-arrow-position-for-shorts]",
       "ytd-reel-shelf-renderer",
@@ -177,33 +177,33 @@
       "ytm-shorts-lockup-view-model-v2",
       "ytd-rich-section-renderer:has(ytd-rich-shelf-renderer)",
       "ytd-rich-shelf-renderer",
-      "ytd-mini-guide-entry-renderer[aria-label=\"Shorts\"]",
-      ".ytd-mini-guide-entry-renderer[title=\"Shorts\"]",
-      ".ytd-guide-entry-renderer[title=\"Shorts\"]",
-      "yt-tab-shape[tab-title=\"Shorts\"]",
-      ".ytd-mini-guide-entry-renderer[title^=\"Shorts\"]"
+      'ytd-mini-guide-entry-renderer[aria-label="Shorts"]',
+      '.ytd-mini-guide-entry-renderer[title="Shorts"]',
+      '.ytd-guide-entry-renderer[title="Shorts"]',
+      'yt-tab-shape[tab-title="Shorts"]',
+      '.ytd-mini-guide-entry-renderer[title^="Shorts"]',
     ],
-    "hideWatchTeaserBox": [
+    hideWatchTeaserBox: [
       "yt-video-metadata-carousel-view-model",
-      "#teaser-carousel.ytd-watch-metadata"
+      "#teaser-carousel.ytd-watch-metadata",
     ],
-    "hideShortsRecommended": [
+    hideShortsRecommended: [
       "#related ytd-rich-section-renderer:has(ytd-rich-shelf-renderer)",
       "#related ytd-rich-shelf-renderer",
       "#related yt-horizontal-list-renderer[override-arrow-position-for-shorts]",
       "#related ytd-reel-shelf-renderer",
       "#related ytm-shorts-lockup-view-model",
       "#related ytm-shorts-lockup-view-model-v2",
-      "#related ytd-video-renderer:has(a[href*=\"/shorts/\"])",
-      "#related ytd-shelf-renderer:has(a[href*=\"/shorts/\"])",
+      '#related ytd-video-renderer:has(a[href*="/shorts/"])',
+      '#related ytd-shelf-renderer:has(a[href*="/shorts/"])',
       "#related grid-shelf-view-model",
-      "#related yt-horizontal-list-renderer:has(a[href*=\"/shorts/\"])",
-      "#related ytd-compact-video-renderer:has(a[href*=\"/shorts/\"])",
-      "#related ytd-rich-section-renderer:has(a[href*=\"/shorts/\"])",
+      '#related yt-horizontal-list-renderer:has(a[href*="/shorts/"])',
+      '#related ytd-compact-video-renderer:has(a[href*="/shorts/"])',
+      '#related ytd-rich-section-renderer:has(a[href*="/shorts/"])',
       "#related [is-shorts]",
-      "#related [is-shorts-content]"
+      "#related [is-shorts-content]",
     ],
-    "hideAllPostsYoutubers": [
+    hideAllPostsYoutubers: [
       "ytd-backstage-post-renderer",
       "ytd-backstage-post-thread-renderer",
       "ytd-rich-item-renderer:has(ytd-backstage-post-renderer)",
@@ -212,22 +212,22 @@
       "yt-horizontal-list-renderer[is-search-post-shelf]",
       "ytd-rich-section-renderer:has(yt-horizontal-list-renderer[is-search-post-shelf])",
       "ytd-shelf-renderer:has(ytd-post-renderer)",
-      "ytd-rich-section-renderer:has(ytd-post-renderer)"
+      "ytd-rich-section-renderer:has(ytd-post-renderer)",
     ],
-    "hideYoutubeFeatured": [
+    hideYoutubeFeatured: [
       "ytd-shelf-renderer:has(ytd-brand-video-shelf-renderer)",
       "ytd-statement-banner-renderer",
       "ytd-brand-video-singleton-renderer",
       "ytd-brand-video-shelf-renderer",
       ".ytd-brand-video-shelf-renderer",
-      "ytd-rich-section-renderer:has(ytd-brand-video-shelf-renderer)"
+      "ytd-rich-section-renderer:has(ytd-brand-video-shelf-renderer)",
     ],
-    "hideNotRelatedWhenSearch": [
+    hideNotRelatedWhenSearch: [
       "ytd-search ytd-search-pyv-renderer",
       "ytd-search ytd-shelf-renderer",
-      "ytd-search grid-shelf-view-model"
+      "ytd-search grid-shelf-view-model",
     ],
-    "hideSearchPeopleAlsoSearched": [
+    hideSearchPeopleAlsoSearched: [
       "ytd-search ytd-shelf-renderer:has([is-search-vod-shelf])",
       "ytd-search ytd-shelf-renderer:has(yt-horizontal-list-renderer[is-search-vod-shelf])",
       "ytd-search ytd-rich-section-renderer:has([is-search-vod-shelf])",
@@ -237,15 +237,13 @@
       "ytd-search ytd-shelf-renderer:has(ytd-search-refinement-card-renderer)",
       "ytd-search ytd-rich-section-renderer:has(ytd-search-refinement-card-renderer)",
       "ytd-search ytd-horizontal-card-list-renderer:has(ytd-search-refinement-card-renderer)",
-      "ytd-search ytd-shelf-renderer:has(a[href*=\"/results?search_query=\"])",
-      "ytd-search ytd-rich-section-renderer:has(a[href*=\"/results?search_query=\"])",
-      "ytd-search ytd-horizontal-card-list-renderer:has(a[href*=\"/results?search_query=\"])",
-      "ytd-search ytd-horizontal-card-list-renderer[is-search][card-list-style=\"HORIZONTAL_CARD_LIST_STYLE_TYPE_NARROW_SHELF\"]"
+      'ytd-search ytd-shelf-renderer:has(a[href*="/results?search_query="])',
+      'ytd-search ytd-rich-section-renderer:has(a[href*="/results?search_query="])',
+      'ytd-search ytd-horizontal-card-list-renderer:has(a[href*="/results?search_query="])',
+      'ytd-search ytd-horizontal-card-list-renderer[is-search][card-list-style="HORIZONTAL_CARD_LIST_STYLE_TYPE_NARROW_SHELF"]',
     ],
-    "hideChannelsWhenSearch": [
-      "ytd-search #contents > ytd-channel-renderer"
-    ],
-    "hideMerch": [
+    hideChannelsWhenSearch: ["ytd-search #contents > ytd-channel-renderer"],
+    hideMerch: [
       "yt-shopping-timely-shelf-content-view-model",
       "#shopping-timely-shelf",
       "ytd-merch-shelf-renderer",
@@ -253,88 +251,74 @@
       "#merch-shelf",
       "#product-shelf",
       ".ytp-featured-product",
-      ".ytp-button:has(img[src*=\"/shopping?\"])",
-      "ytd-engagement-panel-section-list-renderer[target-id^=\"shopping_panel_for_entry_point\"]",
+      '.ytp-button:has(img[src*="/shopping?"])',
+      'ytd-engagement-panel-section-list-renderer[target-id^="shopping_panel_for_entry_point"]',
       ".ytp-suggested-action:has(.ytp-suggested-action-product-thumbnail)",
-      "ytd-engagement-panel-section-list-renderer[target-id*=\"shopping_\"]"
+      'ytd-engagement-panel-section-list-renderer[target-id*="shopping_"]',
     ],
-    "hidePlayerAutoplayButton": [
-      ".ytp-button:has(.ytp-autonav-toggle-button-container)"
+    hidePlayerAutoplayButton: [
+      ".ytp-button:has(.ytp-autonav-toggle-button-container)",
     ],
-    "hidePlayerActionSuggests": [
-      ".ytp-suggested-action"
+    hidePlayerActionSuggests: [".ytp-suggested-action"],
+    hideTickets: ["#ticket-shelf", "ytd-ticket-shelf-renderer"],
+    hideDonations: ["#donation-shelf", "ytd-donation-shelf-renderer"],
+    hideWatchPanels: ["#panels.ytd-watch-flexy"],
+    hideWatchChaptersPanel: [
+      "ytd-engagement-panel-section-list-renderer:not([target-id])",
     ],
-    "hideTickets": [
-      "#ticket-shelf",
-      "ytd-ticket-shelf-renderer"
+    hideWatchChatPanel: [
+      'ytd-engagement-panel-section-list-renderer[target-id="PAyouchat"]',
     ],
-    "hideDonations": [
-      "#donation-shelf",
-      "ytd-donation-shelf-renderer"
+    hideWatchTranscriptionPanel: [
+      'ytd-engagement-panel-section-list-renderer[target-id="PAmodern_transcript_view"]',
+      'ytd-engagement-panel-section-list-renderer[target-id="engagement-panel-searchable-transcript"]',
     ],
-    "hideWatchPanels": [
-      "#panels.ytd-watch-flexy"
+    hideWatchCommentsPanel: [
+      'ytd-engagement-panel-section-list-renderer[target-id="engagement-panel-comments-section"]',
     ],
-    "hideWatchChaptersPanel": [
-      "ytd-engagement-panel-section-list-renderer:not([target-id])"
+    hideWatchSearchPanel: [
+      'ytd-engagement-panel-section-list-renderer[target-id="PAsearch_preview"]',
     ],
-    "hideWatchChatPanel": [
-      "ytd-engagement-panel-section-list-renderer[target-id=\"PAyouchat\"]"
+    hideWatchClipPanel: [
+      'ytd-engagement-panel-section-list-renderer[target-id="engagement-panel-clip-create"]',
     ],
-    "hideWatchTranscriptionPanel": [
-      "ytd-engagement-panel-section-list-renderer[target-id=\"PAmodern_transcript_view\"]",
-      "ytd-engagement-panel-section-list-renderer[target-id=\"engagement-panel-searchable-transcript\"]"
+    hideWatchDescriptionPanel: [
+      'ytd-engagement-panel-section-list-renderer[target-id="engagement-panel-structured-description"]',
     ],
-    "hideWatchCommentsPanel": [
-      "ytd-engagement-panel-section-list-renderer[target-id=\"engagement-panel-comments-section\"]"
-    ],
-    "hideWatchSearchPanel": [
-      "ytd-engagement-panel-section-list-renderer[target-id=\"PAsearch_preview\"]"
-    ],
-    "hideWatchClipPanel": [
-      "ytd-engagement-panel-section-list-renderer[target-id=\"engagement-panel-clip-create\"]"
-    ],
-    "hideWatchDescriptionPanel": [
-      "ytd-engagement-panel-section-list-renderer[target-id=\"engagement-panel-structured-description\"]"
-    ],
-    "hideRelatedChannel": [
-      "#related.ytd-watch-flexy ytd-channel-renderer"
-    ],
-    "hideItemsPremium": [
+    hideRelatedChannel: ["#related.ytd-watch-flexy ytd-channel-renderer"],
+    hideItemsPremium: [
       "ytmusic-menu-service-item-download-renderer",
       ".ytp-menuitem:has(.ytp-premium-label)",
       ".ytp-menuitem:has(.ytp-menuitem-premium-badge)",
       "ytd-download-button-renderer",
       "ytd-menu-service-item-download-renderer",
       "yt-download-list-item-view-model",
-      "ytd-watch-flexy button[aria-label^=\"Remove ads\"]",
-      "ytd-watch-flexy button[aria-label^=\"Quitar anuncios\"]",
-      "ytd-watch-flexy button[aria-label^=\"Saltar anuncios\"]",
-      "ytd-watch-flexy button[aria-label^=\"Eliminar anuncios\"]",
-      "ytd-watch-flexy button[aria-label^=\"Suprimir anuncios\"]",
-      "ytd-watch-flexy button[aria-label^=\"Rimuovi annunci\"]",
-      "ytd-watch-flexy button[aria-label^=\"Anzeigen entfernen\"]",
-      "ytd-watch-flexy button[aria-label^=\"Remover anúncios\"]",
-      "ytd-watch-flexy button[aria-label^=\"Hapus iklan\"]",
-      "ytd-watch-flexy button[aria-label^=\"Eliminar publicidade\"]",
-      "ytd-watch-flexy button[aria-label^=\"Reklamları kaldır\"]",
-      "ytd-watch-flexy button[aria-label^=\"Убрать рекламу\"]",
-      "ytd-watch-flexy button[aria-label^=\"Bỏ quảng cáo\"]",
-      "ytd-watch-flexy button[aria-label^=\"删除广告\"]",
-      "ytd-watch-flexy button[aria-label^=\"광고 제거\"]",
-      ".ytp-button:has(.ytp-variable-speed-panel-premium-upsell-icon)"
+      'ytd-watch-flexy button[aria-label^="Remove ads"]',
+      'ytd-watch-flexy button[aria-label^="Quitar anuncios"]',
+      'ytd-watch-flexy button[aria-label^="Saltar anuncios"]',
+      'ytd-watch-flexy button[aria-label^="Eliminar anuncios"]',
+      'ytd-watch-flexy button[aria-label^="Suprimir anuncios"]',
+      'ytd-watch-flexy button[aria-label^="Rimuovi annunci"]',
+      'ytd-watch-flexy button[aria-label^="Anzeigen entfernen"]',
+      'ytd-watch-flexy button[aria-label^="Remover anúncios"]',
+      'ytd-watch-flexy button[aria-label^="Hapus iklan"]',
+      'ytd-watch-flexy button[aria-label^="Eliminar publicidade"]',
+      'ytd-watch-flexy button[aria-label^="Reklamları kaldır"]',
+      'ytd-watch-flexy button[aria-label^="Убрать рекламу"]',
+      'ytd-watch-flexy button[aria-label^="Bỏ quảng cáo"]',
+      'ytd-watch-flexy button[aria-label^="删除广告"]',
+      'ytd-watch-flexy button[aria-label^="광고 제거"]',
+      ".ytp-button:has(.ytp-variable-speed-panel-premium-upsell-icon)",
     ],
-    "hideWaterMark": [
-      "button.branding-img-container.ytp-button"
+    hideWaterMark: ["button.branding-img-container.ytp-button"],
+    hideCulturalMoment: [
+      ".ytp-cultural-moment-overlay.ytp-hip-hop-50-overlay.ytp-button",
     ],
-    "hideCulturalMoment": [
-      ".ytp-cultural-moment-overlay.ytp-hip-hop-50-overlay.ytp-button"
-    ],
-    "allowPlayAllVideos": [
+    allowPlayAllVideos: [
       "div#blocking-container.style-scope.ytd-miniplayer",
-      ".ytdMiniplayerPlayerContainerDisabled"
+      ".ytdMiniplayerPlayerContainerDisabled",
     ],
-    "hidePromoMembers": [
+    hidePromoMembers: [
       ".ytd-popup.ytd-upsell-dialog-renderer",
       ".ytd-popup.ytd-tvupsell-dialog-renderer",
       ".ytd-popup.ytd-consolidated-privacy-message-renderer",
@@ -351,9 +335,9 @@
       ".ytd-popup.ytd-account-dialog",
       ".ytd-popup.ytd-apple-sign-in-dialog-renderer",
       ".ytd-popup.ytd-canc",
-      "yt-mealbar-promo-renderer"
+      "yt-mealbar-promo-renderer",
     ],
-    "hideCompanyPromos": [
+    hideCompanyPromos: [
       "#video-masthead",
       ".ytd-banner-promo-renderer-layout",
       "ytd-banner-promo-renderer",
@@ -366,7 +350,7 @@
       "#YtSparklesVisibilityIdentifier",
       "#feed-pyv-container",
       "#pla-shelf",
-      ".list-view[style=\"margin: 7px 0pt;\"]",
+      '.list-view[style="margin: 7px 0pt;"]',
       ".promoted-sparkles-text-search-root-container",
       ".promoted-videos",
       ".ytd-action-companion-ad-renderer",
@@ -375,35 +359,23 @@
       "ytmusic-mealbar-promo-renderer",
       ".ytd-promoted-sparkles-text-search-renderer",
       ".ytd-promoted-video-renderer",
-      "YTM-PROMOTED-VIDEO-RENDERER"
+      "YTM-PROMOTED-VIDEO-RENDERER",
     ],
-    "hideSearchDidYouMean": [
+    hideSearchDidYouMean: [
       "yt-did-you-mean-renderer",
       "yt-showing-results-for-renderer",
-      "yt-search-query-correction"
+      "yt-search-query-correction",
     ],
-    "hideSearchSecondaryInner": [
-      "ytd-secondary-search-container-renderer"
+    hideSearchSecondaryInner: ["ytd-secondary-search-container-renderer"],
+    hidePlayerFullScreenGrid: [".ytp-fullscreen-grid"],
+    hidePreviewPlayer: ["#video-preview"],
+    hideChannelPlayer: ["ytd-channel-video-player-renderer"],
+    hidePromoPlayer: [
+      "ytd-default-promo-panel-renderer-inline-playback-renderer",
     ],
-    "hidePlayerFullScreenGrid": [
-      ".ytp-fullscreen-grid"
-    ],
-    "hidePreviewPlayer": [
-      "#video-preview"
-    ],
-    "hideChannelPlayer": [
-      "ytd-channel-video-player-renderer"
-    ],
-    "hidePromoPlayer": [
-      "ytd-default-promo-panel-renderer-inline-playback-renderer"
-    ],
-    "hideMiniplayerBar": [
-      "ytd-miniplayer-info-bar"
-    ],
-    "hideLogoYoodle": [
-      "ytd-yoodle-renderer"
-    ],
-    "hideAds": [
+    hideMiniplayerBar: ["ytd-miniplayer-info-bar"],
+    hideLogoYoodle: ["ytd-yoodle-renderer"],
+    hideAds: [
       "ad-badge-view-model",
       "#promotion-shelf",
       ".ytp-ad-player-overlay-layout",
@@ -427,14 +399,14 @@
       "ytd-engagement-panel-section-list-renderer[target-id='engagement-panel-ads']",
       "ytd-action-companion-ad-renderer",
       "ytd-companion-slot-renderer",
-      "a[href^=\"https://www.googleadservices.com/pagead/aclk?\"]",
+      'a[href^="https://www.googleadservices.com/pagead/aclk?"]',
       ".badge-style-type-ad",
       ".sparkles-light-cta",
       "#feed-pyv-container",
       "#feedmodule-PRO",
       "#homepage-chrome-side-promo",
       "#offer-module",
-      "#pla-shelf > ytd-pla-shelf-renderer[class=\"style-scope ytd-watch\"]",
+      '#pla-shelf > ytd-pla-shelf-renderer[class="style-scope ytd-watch"]',
       "#pla-shelf",
       "#premium-yva",
       "#promo-info",
@@ -452,7 +424,7 @@
       ".carousel-offer-url-container",
       ".companion-ad-container",
       ".GoogleActiveViewElement",
-      ".list-view[style=\"margin: 7px 0pt;\"]",
+      '.list-view[style="margin: 7px 0pt;"]',
       ".promoted-sparkles-text-search-root-container",
       ".promoted-videos",
       ".searchView.list-view",
@@ -470,10 +442,10 @@
       ".ytp-ad-image-overlay",
       ".ytp-ad-progress",
       ".ytp-ad-progress-list",
-      "[class*=\"ytd-display-ad-\"]",
-      "[layout*=\"display-ad-\"]",
-      "a[href^=\"http://www.youtube.com/cthru?\"]",
-      "a[href^=\"https://www.youtube.com/cthru?\"]",
+      '[class*="ytd-display-ad-"]',
+      '[layout*="display-ad-"]',
+      'a[href^="http://www.youtube.com/cthru?"]',
+      'a[href^="https://www.youtube.com/cthru?"]',
       "ytd-banner-promo-renderer",
       "ytd-promoted-sparkles-text-search-renderer",
       "ytd-promoted-sparkles-web-renderer",
@@ -481,47 +453,37 @@
       "ytd-single-option-survey-renderer",
       "ytd-video-masthead-ad-advertiser-info-renderer",
       ".ytp-ad-action-interstitial",
-      ".ytp-cued-thumbnail-overlay > div[style*=\"/sddefault.jpg\"]",
-      "a[href^=\"/watch?v=\"][onclick^=\"return koya.onEvent(arguments[0]||window.event,'\"]:not([role]):not([class]):not([id])",
-      "a[onclick*='\"ping_url\":\"http://www.google.com/aclk?']",
+      '.ytp-cued-thumbnail-overlay > div[style*="/sddefault.jpg"]',
+      'a[href^="/watch?v="][onclick^="return koya.onEvent(arguments[0]||window.event,\'"]:not([role]):not([class]):not([id])',
+      'a[onclick*=\'"ping_url":"http://www.google.com/aclk?\']',
       "ytm-companion-ad-renderer",
       "ytm-companion-slot",
       "ytm-promoted-sparkles-text-search-renderer",
       "ytm-promoted-sparkles-web-renderer",
       "ytm-promoted-video-renderer",
-      "iframe[src^=\"https://consent.youtube.com/signedin/landing\"]"
+      'iframe[src^="https://consent.youtube.com/signedin/landing"]',
     ],
-    "hidePlayerAds": [
+    hidePlayerAds: [
       ".ytp-ad-overlay-container",
       ".ytp-ad-overlay-slot",
       ".ytp-ad-progress-list",
       ".ytp-ad-player-overlay-flyout-cta",
-      ".ytp-video-interstitial-buttoned-centered-layout div"
+      ".ytp-video-interstitial-buttoned-centered-layout div",
     ],
-    "hidePlayerAnnotations": [],
-    "hideWatchDownloadButton": [
+    hidePlayerAnnotations: [],
+    hideWatchDownloadButton: [
       "ytd-menu-service-item-download-renderer",
-      "ytd-download-button-renderer"
+      "ytd-download-button-renderer",
     ],
-    "hidePlayerEndsCards": [
-      ".ytp-ce-element"
+    hidePlayerEndsCards: [".ytp-ce-element"],
+    hidePlayerEndsCardsChannel: [".ytp-ce-element.ytp-ce-channel-this"],
+    hidePlayerEndsCardsExternalChannel: [
+      ".ytp-ce-element.ytp-ce-channel:not(.ytp-ce-channel-this)",
     ],
-    "hidePlayerEndsCardsChannel": [
-      ".ytp-ce-element.ytp-ce-channel-this"
-    ],
-    "hidePlayerEndsCardsExternalChannel": [
-      ".ytp-ce-element.ytp-ce-channel:not(.ytp-ce-channel-this)"
-    ],
-    "hidePlayerEndsCardsPlaylist": [
-      ".ytp-ce-element.ytp-ce-playlist"
-    ],
-    "hidePlayerEndsCardsVideos": [
-      ".ytp-ce-element.ytp-ce-video"
-    ],
-    "hidePlayerEndsCardsWeb": [
-      ".ytp-ce-element.ytp-ce-webside"
-    ],
-    "hidePromoYoutubePremium": [
+    hidePlayerEndsCardsPlaylist: [".ytp-ce-element.ytp-ce-playlist"],
+    hidePlayerEndsCardsVideos: [".ytp-ce-element.ytp-ce-video"],
+    hidePlayerEndsCardsWeb: [".ytp-ce-element.ytp-ce-webside"],
+    hidePromoYoutubePremium: [
       "ytd-video-quality-promo-renderer",
       "ytd-popup-container .ytd-popup.ytd-premium-upsell-dialog-renderer",
       "ytd-popup-container .ytd-popup.ytd-subscription-button-renderer",
@@ -539,704 +501,614 @@
       "ytd-banner-promo-renderer",
       ".ytd-banner-promo-renderer",
       "upsell-view-model",
-      "a[href*=\"/premium\"]",
-      "yt-lockup-view-model:has(a[href*=\"/premium\"])"
+      'a[href*="/premium"]',
+      'yt-lockup-view-model:has(a[href*="/premium"])',
     ],
-    "hideSideNavBarYtPremiumButton": [
-      ".ytd-guide-entry-renderer[href*=\"/premium\"]"
+    hideSideNavBarYtPremiumButton: [
+      '.ytd-guide-entry-renderer[href*="/premium"]',
     ],
-    "hideSideNavBarConfigButton": [
-      ".ytd-guide-entry-renderer[href*=\"/account\"]"
+    hideSideNavBarConfigButton: ['.ytd-guide-entry-renderer[href*="/account"]'],
+    hideSideNavBarReportButton: [
+      '.ytd-guide-entry-renderer[href*="/reporthistory"]',
     ],
-    "hideSideNavBarReportButton": [
-      ".ytd-guide-entry-renderer[href*=\"/reporthistory\"]"
+    hideSideNavBarHelpButton: [],
+    hideSideNavBarCommentsButton: [],
+    hideCommentsSorter: [
+      "yt-sort-filter-sub-menu-renderer.ytd-comments-header-renderer",
     ],
-    "hideSideNavBarHelpButton": [],
-    "hideSideNavBarCommentsButton": [],
-    "hideCommentsSorter": [
-      "yt-sort-filter-sub-menu-renderer.ytd-comments-header-renderer"
-    ],
-    "hideCommentsHeader": [
-      "ytd-comments-header-renderer"
-    ],
-    "hideRelatedMixs": [
-      "#related yt-lockup-view-model:has(a[href*=\"list=RDMM\"])",
-      "#related yt-lockup-video-renderer:has(a[href*=\"list=RDMM\"])",
-      "#related ytd-grid-video-renderer:has(a[href*=\"list=RDMM\"])",
-      "#related ytd-compact-video-renderer:has(a[href*=\"list=RDMM\"])",
-      "#related ytd-video-renderer:has(a[href*=\"list=RDMM\"])",
-      "#related yt-lockup-view-model:has(a[href*=\"&start_radio=\"][href*=\"&rv=\"])",
-      "#related yt-lockup-video-renderer:has(a[href*=\"&start_radio=\"][href*=\"&rv=\"])",
-      "#related ytd-grid-video-renderer:has(a[href*=\"&start_radio=\"][href*=\"&rv=\"])",
-      "#related ytd-compact-video-renderer:has(a[href*=\"&start_radio=\"][href*=\"&rv=\"])",
-      "#related ytd-video-renderer:has(a[href*=\"&start_radio=\"][href*=\"&rv=\"])",
+    hideCommentsHeader: ["ytd-comments-header-renderer"],
+    hideRelatedMixs: [
+      '#related yt-lockup-view-model:has(a[href*="list=RDMM"])',
+      '#related yt-lockup-video-renderer:has(a[href*="list=RDMM"])',
+      '#related ytd-grid-video-renderer:has(a[href*="list=RDMM"])',
+      '#related ytd-compact-video-renderer:has(a[href*="list=RDMM"])',
+      '#related ytd-video-renderer:has(a[href*="list=RDMM"])',
+      '#related yt-lockup-view-model:has(a[href*="&start_radio="][href*="&rv="])',
+      '#related yt-lockup-video-renderer:has(a[href*="&start_radio="][href*="&rv="])',
+      '#related ytd-grid-video-renderer:has(a[href*="&start_radio="][href*="&rv="])',
+      '#related ytd-compact-video-renderer:has(a[href*="&start_radio="][href*="&rv="])',
+      '#related ytd-video-renderer:has(a[href*="&start_radio="][href*="&rv="])',
       "#related yt-lockup-view-model:has(yt-collection-thumbnail-view-model)",
       "#related yt-lockup-video-renderer:has(yt-collection-thumbnail-view-model)",
       "#related ytd-grid-video-renderer:has(yt-collection-thumbnail-view-model)",
       "#related ytd-compact-video-renderer:has(yt-collection-thumbnail-view-model)",
       "#related ytd-video-renderer:has(yt-collection-thumbnail-view-model)",
-      "#related ytd-radio-renderer"
+      "#related ytd-radio-renderer",
     ],
-    "hideRelatedPlaylist": [
-      "#related yt-lockup-view-model:has(a[href*=\"list=\"]):not(:has(a[href*=\"list=RDMM\"], a[href*=\"start_radio=\"]))",
-      "#related yt-lockup-video-renderer:has(a[href*=\"list=\"]):not(:has(a[href*=\"list=RDMM\"], a[href*=\"start_radio=\"]))",
-      "#related ytd-grid-video-renderer:has(a[href*=\"list=\"]):not(:has(a[href*=\"list=RDMM\"], a[href*=\"start_radio=\"]))",
-      "#related ytd-compact-video-renderer:has(a[href*=\"list=\"]):not(:has(a[href*=\"list=RDMM\"], a[href*=\"start_radio=\"]))",
-      "#related ytd-video-renderer:has(a[href*=\"list=\"]):not(:has(a[href*=\"list=RDMM\"], a[href*=\"start_radio=\"]))",
-      "#related ytd-playlist-video-renderer"
+    hideRelatedPlaylist: [
+      '#related yt-lockup-view-model:has(a[href*="list="]):not(:has(a[href*="list=RDMM"], a[href*="start_radio="]))',
+      '#related yt-lockup-video-renderer:has(a[href*="list="]):not(:has(a[href*="list=RDMM"], a[href*="start_radio="]))',
+      '#related ytd-grid-video-renderer:has(a[href*="list="]):not(:has(a[href*="list=RDMM"], a[href*="start_radio="]))',
+      '#related ytd-compact-video-renderer:has(a[href*="list="]):not(:has(a[href*="list=RDMM"], a[href*="start_radio="]))',
+      '#related ytd-video-renderer:has(a[href*="list="]):not(:has(a[href*="list=RDMM"], a[href*="start_radio="]))',
+      "#related ytd-playlist-video-renderer",
     ],
-    "hidePlayerBtnChapters": [
-      ".ytp-left-controls .ytp-chapter-container"
+    hidePlayerBtnChapters: [".ytp-left-controls .ytp-chapter-container"],
+    hideSideNavBarYtKidsButton: [
+      'ytd-guide-entry-renderer:has(a[href*="/www.youtubekids.com/"])',
+      '.ytd-guide-entry-renderer[href*="/www.youtubekids.com/"]',
     ],
-    "hideSideNavBarYtKidsButton": [
-      "ytd-guide-entry-renderer:has(a[href*=\"/www.youtubekids.com/\"])",
-      ".ytd-guide-entry-renderer[href*=\"/www.youtubekids.com/\"]"
+    hideSideNavBarYtLabsButton: [
+      '.ytd-guide-entry-renderer[href="https://www.youtube.com/labs"]',
+      '.ytd-guide-entry-renderer[href="/labs"]',
     ],
-    "hideSideNavBarYtLabsButton": [
-      ".ytd-guide-entry-renderer[href=\"https://www.youtube.com/labs\"]",
-      ".ytd-guide-entry-renderer[href=\"/labs\"]"
+    hideSideNavBarYtmMusicButton: [
+      'ytd-guide-entry-renderer:has(a[href*="/music.youtube.com/"])',
+      '.ytd-guide-entry-renderer[href*="/music.youtube.com/"]',
     ],
-    "hideSideNavBarYtmMusicButton": [
-      "ytd-guide-entry-renderer:has(a[href*=\"/music.youtube.com/\"])",
-      ".ytd-guide-entry-renderer[href*=\"/music.youtube.com/\"]"
+    hideSideNavBarYtStudioButton: [
+      'ytd-guide-entry-renderer:has(a[href*="/studio.youtube.com/"])',
+      '.ytd-guide-entry-renderer[href*="/studio.youtube.com/"]',
     ],
-    "hideSideNavBarYtStudioButton": [
-      "ytd-guide-entry-renderer:has(a[href*=\"/studio.youtube.com/\"])",
-      ".ytd-guide-entry-renderer[href*=\"/studio.youtube.com/\"]"
-    ],
-    "hideLiveChat": [
+    hideLiveChat: [
       "ytd-live-chat-frame",
       "#show-hide-button.ytd-live-chat-frame",
-      "#chat-container.ytd-watch-flexy"
+      "#chat-container.ytd-watch-flexy",
     ],
-    "hideRepetionLiveChat": [
-      "#show-hide-button.ytd-live-chat-frame"
+    hideRepetionLiveChat: ["#show-hide-button.ytd-live-chat-frame"],
+    hideRepetionLiveChatDisabled: ["ytd-message-renderer.ytd-live-chat-frame"],
+    hideFeedFiltersNavBar: ["ytd-feed-filter-chip-bar-renderer"],
+    hideRelatedVideosNavBar: ["yt-related-chip-cloud-renderer"],
+    hideSideNavBarSectionChannelsSubscribed: [
+      "ytd-guide-section-renderer:nth-child(2)",
     ],
-    "hideRepetionLiveChatDisabled": [
-      "ytd-message-renderer.ytd-live-chat-frame"
+    hidePlayerTopPlaylist: ["ytp-playlist-menu-button"],
+    hideDescriptionExtraContent: ['.ytd-watch-metadata[slot="extra-content"]'],
+    hideDescriptionGemini: ["yt-video-description-youchat-section-view-model"],
+    hideDescriptionGames: ["yt-video-attributes-section-view-model"],
+    hideDescriptionMusic: [
+      "ytd-horizontal-card-list-renderer.ytd-structured-description-content-renderer[has-video-attribute-view-models]",
     ],
-    "hideFeedFiltersNavBar": [
-      "ytd-feed-filter-chip-bar-renderer"
+    hideDescriptionChapters: [
+      "ytd-horizontal-card-list-renderer[modern-chapters]",
     ],
-    "hideRelatedVideosNavBar": [
-      "yt-related-chip-cloud-renderer"
-    ],
-    "hideSideNavBarSectionChannelsSubscribed": [
-      "ytd-guide-section-renderer:nth-child(2)"
-    ],
-    "hidePlayerTopPlaylist": [
-      "ytp-playlist-menu-button"
-    ],
-    "hideDescriptionExtraContent": [
-      ".ytd-watch-metadata[slot=\"extra-content\"]"
-    ],
-    "hideDescriptionGemini": [
-      "yt-video-description-youchat-section-view-model"
-    ],
-    "hideDescriptionGames": [
-      "yt-video-attributes-section-view-model"
-    ],
-    "hideDescriptionMusic": [
-      "ytd-horizontal-card-list-renderer.ytd-structured-description-content-renderer[has-video-attribute-view-models]"
-    ],
-    "hideDescriptionChapters": [
-      "ytd-horizontal-card-list-renderer[modern-chapters]"
-    ],
-    "hideDescriptionTranscription": [
+    hideDescriptionTranscription: [
       "ytd-video-description-transcript-section-renderer.ytd-structured-description-content-renderer",
-      "ytd-video-description-transcript-section-renderer"
+      "ytd-video-description-transcript-section-renderer",
     ],
-    "hideDescriptionInfoChannel": [
-      "ytd-video-description-infocards-section-renderer.ytd-structured-description-content-renderer"
+    hideDescriptionInfoChannel: [
+      "ytd-video-description-infocards-section-renderer.ytd-structured-description-content-renderer",
     ],
-    "hideTopSideNavMicButton": [
-      "ytd-masthead #voice-search-button"
+    hideTopSideNavMicButton: ["ytd-masthead #voice-search-button"],
+    hideTopSideNavCreateVideo: [
+      'ytd-button-renderer:has(a[href*="/upload"])',
+      '#end.ytd-masthead #buttons ytd-button-renderer:has(button[aria-label*="Crear"])',
+      '#end.ytd-masthead #buttons ytd-button-renderer:has(button[aria-label*="Create"])',
+      '#end.ytd-masthead #buttons ytd-button-renderer:has(button[aria-label*="Créer"])',
+      '#end.ytd-masthead #buttons ytd-button-renderer:has(button[aria-label*="Erstellen"])',
+      '#end.ytd-masthead #buttons ytd-button-renderer:has(button[aria-label*="Crea"])',
+      '#end.ytd-masthead #buttons ytd-button-renderer:has(button[aria-label*="Criar"])',
+      '#end.ytd-masthead #buttons ytd-button-renderer:has(button[aria-label*="Utwórz"])',
+      '#end.ytd-masthead #buttons ytd-button-renderer:has(button[aria-label*="Создать"])',
+      '#end.ytd-masthead #buttons ytd-button-renderer:has(button[aria-label*="Створити"])',
+      '#end.ytd-masthead #buttons ytd-button-renderer:has(button[aria-label*="Oluştur"])',
+      '#end.ytd-masthead #buttons ytd-button-renderer:has(button[aria-label*="Δημιουργία"])',
+      '#end.ytd-masthead #buttons ytd-button-renderer:has(button[aria-label*="Létrehozás"])',
+      '#end.ytd-masthead #buttons ytd-button-renderer:has(button[aria-label*="Vytvořit"])',
+      '#end.ytd-masthead #buttons ytd-button-renderer:has(button[aria-label*="Vytvoriť"])',
+      '#end.ytd-masthead #buttons ytd-button-renderer:has(button[aria-label*="Maak"])',
+      '#end.ytd-masthead #buttons ytd-button-renderer:has(button[aria-label*="Opret"])',
+      '#end.ytd-masthead #buttons ytd-button-renderer:has(button[aria-label*="Opprett"])',
+      '#end.ytd-masthead #buttons ytd-button-renderer:has(button[aria-label*="Skapa"])',
+      '#end.ytd-masthead #buttons ytd-button-renderer:has(button[aria-label*="Luo"])',
+      '#end.ytd-masthead #buttons ytd-button-renderer:has(button[aria-label*="Ustvari"])',
+      '#end.ytd-masthead #buttons ytd-button-renderer:has(button[aria-label*="Kreiraj"])',
+      '#end.ytd-masthead #buttons ytd-button-renderer:has(button[aria-label*="Створи"])',
+      '#end.ytd-masthead #buttons ytd-button-renderer:has(button[aria-label*="Buat"])',
+      '#end.ytd-masthead #buttons ytd-button-renderer:has(button[aria-label*="作成"])',
+      '#end.ytd-masthead #buttons ytd-button-renderer:has(button[aria-label*="만들기"])',
+      '#end.ytd-masthead #buttons ytd-button-renderer:has(button[aria-label*="创建"])',
+      '#end.ytd-masthead #buttons ytd-button-renderer:has(button[aria-label*="建立"])',
+      '#end.ytd-masthead #buttons ytd-button-renderer:has(button[aria-label*="สร้าง"])',
+      '#end.ytd-masthead #buttons ytd-button-renderer:has(button[aria-label*="Tạo"])',
+      '#end.ytd-masthead #buttons ytd-button-renderer:has(button[aria-label*="Lumikha"])',
+      '#end.ytd-masthead #buttons ytd-button-renderer:has(button[aria-label*="सृजित"])',
+      '#end.ytd-masthead #buttons ytd-button-renderer:has(button[aria-label*="إنشاء"])',
+      '#end.ytd-masthead #buttons ytd-button-renderer:has(button[aria-label*="ایجاد"])',
+      '#end.ytd-masthead #buttons ytd-button-renderer:has(button[aria-label*="צור"])',
     ],
-    "hideTopSideNavCreateVideo": [
-      "ytd-button-renderer:has(a[href*=\"/upload\"])",
-      "#end.ytd-masthead #buttons ytd-button-renderer:has(button[aria-label*=\"Crear\"])",
-      "#end.ytd-masthead #buttons ytd-button-renderer:has(button[aria-label*=\"Create\"])",
-      "#end.ytd-masthead #buttons ytd-button-renderer:has(button[aria-label*=\"Créer\"])",
-      "#end.ytd-masthead #buttons ytd-button-renderer:has(button[aria-label*=\"Erstellen\"])",
-      "#end.ytd-masthead #buttons ytd-button-renderer:has(button[aria-label*=\"Crea\"])",
-      "#end.ytd-masthead #buttons ytd-button-renderer:has(button[aria-label*=\"Criar\"])",
-      "#end.ytd-masthead #buttons ytd-button-renderer:has(button[aria-label*=\"Utwórz\"])",
-      "#end.ytd-masthead #buttons ytd-button-renderer:has(button[aria-label*=\"Создать\"])",
-      "#end.ytd-masthead #buttons ytd-button-renderer:has(button[aria-label*=\"Створити\"])",
-      "#end.ytd-masthead #buttons ytd-button-renderer:has(button[aria-label*=\"Oluştur\"])",
-      "#end.ytd-masthead #buttons ytd-button-renderer:has(button[aria-label*=\"Δημιουργία\"])",
-      "#end.ytd-masthead #buttons ytd-button-renderer:has(button[aria-label*=\"Létrehozás\"])",
-      "#end.ytd-masthead #buttons ytd-button-renderer:has(button[aria-label*=\"Vytvořit\"])",
-      "#end.ytd-masthead #buttons ytd-button-renderer:has(button[aria-label*=\"Vytvoriť\"])",
-      "#end.ytd-masthead #buttons ytd-button-renderer:has(button[aria-label*=\"Maak\"])",
-      "#end.ytd-masthead #buttons ytd-button-renderer:has(button[aria-label*=\"Opret\"])",
-      "#end.ytd-masthead #buttons ytd-button-renderer:has(button[aria-label*=\"Opprett\"])",
-      "#end.ytd-masthead #buttons ytd-button-renderer:has(button[aria-label*=\"Skapa\"])",
-      "#end.ytd-masthead #buttons ytd-button-renderer:has(button[aria-label*=\"Luo\"])",
-      "#end.ytd-masthead #buttons ytd-button-renderer:has(button[aria-label*=\"Ustvari\"])",
-      "#end.ytd-masthead #buttons ytd-button-renderer:has(button[aria-label*=\"Kreiraj\"])",
-      "#end.ytd-masthead #buttons ytd-button-renderer:has(button[aria-label*=\"Створи\"])",
-      "#end.ytd-masthead #buttons ytd-button-renderer:has(button[aria-label*=\"Buat\"])",
-      "#end.ytd-masthead #buttons ytd-button-renderer:has(button[aria-label*=\"作成\"])",
-      "#end.ytd-masthead #buttons ytd-button-renderer:has(button[aria-label*=\"만들기\"])",
-      "#end.ytd-masthead #buttons ytd-button-renderer:has(button[aria-label*=\"创建\"])",
-      "#end.ytd-masthead #buttons ytd-button-renderer:has(button[aria-label*=\"建立\"])",
-      "#end.ytd-masthead #buttons ytd-button-renderer:has(button[aria-label*=\"สร้าง\"])",
-      "#end.ytd-masthead #buttons ytd-button-renderer:has(button[aria-label*=\"Tạo\"])",
-      "#end.ytd-masthead #buttons ytd-button-renderer:has(button[aria-label*=\"Lumikha\"])",
-      "#end.ytd-masthead #buttons ytd-button-renderer:has(button[aria-label*=\"सृजित\"])",
-      "#end.ytd-masthead #buttons ytd-button-renderer:has(button[aria-label*=\"إنشاء\"])",
-      "#end.ytd-masthead #buttons ytd-button-renderer:has(button[aria-label*=\"ایجاد\"])",
-      "#end.ytd-masthead #buttons ytd-button-renderer:has(button[aria-label*=\"צור\"])"
+    hideTopSideNavNofitication: [
+      "ytd-notification-topbar-button-renderer.ytd-masthead",
     ],
-    "hideTopSideNavNofitication": [
-      "ytd-notification-topbar-button-renderer.ytd-masthead"
+    hideTopSideNavSearchNav: ["ytd-masthead yt-searchbox"],
+    hideTopSideNavUserBtn: ["ytd-masthead ytd-topbar-menu-button-renderer"],
+    hideTopSideNavOpen: ["ytd-masthead #guide-button"],
+    hideSideNavFooter: ["#footer.ytd-guide-renderer"],
+    hideProgressBarThumbnails: ["yt-thumbnail-overlay-progress-bar-view-model"],
+    hideTopSideNavYtLogo: ["mobile-topbar-logo", "ytd-topbar-logo-renderer"],
+    hideWatchJoinButton: [
+      "ytd-watch-flexy #sponsor-button.style-scope.ytd-video-owner-renderer",
     ],
-    "hideTopSideNavSearchNav": [
-      "ytd-masthead yt-searchbox"
+    hideWatchPurchaseButton: [
+      "ytd-watch-flexy #purchase-button.style-scope.ytd-video-owner-renderer",
     ],
-    "hideTopSideNavUserBtn": [
-      "ytd-masthead ytd-topbar-menu-button-renderer"
-    ],
-    "hideTopSideNavOpen": [
-      "ytd-masthead #guide-button"
-    ],
-    "hideSideNavFooter": [
-      "#footer.ytd-guide-renderer"
-    ],
-    "hideProgressBarThumbnails": [
-      "yt-thumbnail-overlay-progress-bar-view-model"
-    ],
-    "hideTopSideNavYtLogo": [
-      "mobile-topbar-logo",
-      "ytd-topbar-logo-renderer"
-    ],
-    "hideWatchJoinButton": [
-      "ytd-watch-flexy #sponsor-button.style-scope.ytd-video-owner-renderer"
-    ],
-    "hideWatchPurchaseButton": [
-      "ytd-watch-flexy #purchase-button.style-scope.ytd-video-owner-renderer"
-    ],
-    "hideWatchSubscribeButton": [
+    hideWatchSubscribeButton: [
       "ytd-watch-flexy #subscribe-button",
-      "ytd-watch-flexy ytd-subscribe-button-renderer"
+      "ytd-watch-flexy ytd-subscribe-button-renderer",
     ],
-    "hidePromoBrandVideos": [
+    hidePromoBrandVideos: [
       "ytd-reel-shelf-renderer ytd-universal-watch-card-renderer:not(.ytd-secondary-search-container-renderer)",
       "ytd-rich-section-renderer ytd-universal-watch-card-renderer:not(.ytd-secondary-search-container-renderer)",
       "grid-shelf-view-model ytd-universal-watch-card-renderer:not(.ytd-secondary-search-container-renderer)",
-      "ytd-shelf-renderer ytd-universal-watch-card-renderer:not(.ytd-secondary-search-container-renderer)"
+      "ytd-shelf-renderer ytd-universal-watch-card-renderer:not(.ytd-secondary-search-container-renderer)",
     ],
-    "hideWatchSubsCountButton": [
-      "#owner-sub-count.ytd-video-owner-renderer"
-    ],
-    "hideWatchLogoChannelButton": [
+    hideWatchSubsCountButton: ["#owner-sub-count.ytd-video-owner-renderer"],
+    hideWatchLogoChannelButton: [
       "#avatar.ytd-video-owner-renderer",
-      "#avatar-stack.ytd-video-owner-renderer"
+      "#avatar-stack.ytd-video-owner-renderer",
     ],
-    "hideWatchBadgeChannelButton": [
-      "#channel-name.ytd-video-owner-renderer ytd-badge-supported-renderer"
+    hideWatchBadgeChannelButton: [
+      "#channel-name.ytd-video-owner-renderer ytd-badge-supported-renderer",
     ],
-    "hideWatchNameChannelButton": [
+    hideWatchNameChannelButton: [
       "#channel-name.ytd-video-owner-renderer .ytd-channel-name",
-      "#attributed-channel-name.ytd-video-owner-renderer"
+      "#attributed-channel-name.ytd-video-owner-renderer",
     ],
-    "hideCommentsLikesButton": [
+    hideCommentsLikesButton: [
       "ytd-comment-thread-renderer #action-buttons #toolbar #vote-count-middle",
       "ytd-comment-thread-renderer #action-buttons #toolbar #like-button",
-      "#like-button.ytd-comment-engagement-bar"
+      "#like-button.ytd-comment-engagement-bar",
     ],
-    "hideCommentsDislikesButton": [
+    hideCommentsDislikesButton: [
       "ytd-comment-thread-renderer #action-buttons #toolbar #dislike-button",
-      "#dislike-button.ytd-comment-engagement-bar"
+      "#dislike-button.ytd-comment-engagement-bar",
     ],
-    "hideCommentsCountHeader": [
-      "#count.ytd-comments-header-renderer"
-    ],
-    "hideCommentsTypeUser": [
+    hideCommentsCountHeader: ["#count.ytd-comments-header-renderer"],
+    hideCommentsTypeUser: [
       "ytd-comment-simplebox-renderer",
-      "#simple-box.ytd-comment-simplebox-renderer"
+      "#simple-box.ytd-comment-simplebox-renderer",
     ],
-    "hideWatchMoreActionsBtn": [
-      "yt-button-shape.ytd-menu-renderer"
-    ],
-    "hideCommentsAvatars": [
-      "ytd-comment-thread-renderer #author-thumbnail"
-    ],
-    "hideCommentsReply": [
+    hideWatchMoreActionsBtn: ["yt-button-shape.ytd-menu-renderer"],
+    hideCommentsAvatars: ["ytd-comment-thread-renderer #author-thumbnail"],
+    hideCommentsReply: [
       "#replies.ytd-comment-thread-renderer",
       ".thread-hitbox.ytd-comment-thread-renderer",
       ".ytd-comment-thread-renderer .threadline",
-      "#reply-button-end.ytd-comment-engagement-bar"
+      "#reply-button-end.ytd-comment-engagement-bar",
     ],
-    "hideCommentsTranslateBtn": [
+    hideCommentsTranslateBtn: [
       "ytd-comments translate-button",
-      "ytd-comments .translate-button"
+      "ytd-comments .translate-button",
     ],
-    "hidePlayerPreviousButton": [
-      ".ytp-prev-button.ytp-button"
+    hidePlayerPreviousButton: [".ytp-prev-button.ytp-button"],
+    hidePlayerPauseButton: [".ytp-play-button.ytp-button"],
+    hidePlayerNextbutton: [".ytp-next-button.ytp-button"],
+    hidePlayerVolumenArea: [".ytp-volume-area"],
+    hidePaidVideoOverlay: [".ytp-paid-content-overlay"],
+    hidePlayerConfig: [".ytp-settings-button.ytp-button"],
+    hidePlayerPipButton: [".ytp-pip-button.ytp-button"],
+    hidePlayerCineModeButton: [".ytp-size-button.ytp-button"],
+    hideMiniSideNavBar: ["ytd-mini-guide-renderer"],
+    hidePlayerCompleteScreenButton: [".ytp-fullscreen-button.ytp-button"],
+    hidePlayerMiniPlayerButton: [".ytp-miniplayer-button.ytp-button"],
+    hidePlayerTvButton: [".ytp-remote-button.ytp-button"],
+    hidePlayerSubtitleButton: [".ytp-subtitles-button.ytp-button"],
+    hidePlayerVideoTitle: ["a.ytp-title-link"],
+    hidePlayerChannelIcon: ["a.ytp-title-channel-logo"],
+    hidePlayerYoutubeHeader: ["a.ytp-youtube-button"],
+    hidePlayerCards: [".ytp-cards-button", ".ytp-cards-teaser"],
+    hideSideNavBarShortButton: [
+      'ytd-mini-guide-entry-renderer[aria-label="Shorts"]',
+      '.ytd-mini-guide-entry-renderer[title="Shorts"]',
+      '.ytd-guide-entry-renderer[title="Shorts"]',
     ],
-    "hidePlayerPauseButton": [
-      ".ytp-play-button.ytp-button"
+    hideSideNavBarHomeButton: [
+      '.ytd-guide-entry-renderer[href="https://www.youtube.com/"]',
+      '.ytd-mini-guide-entry-renderer[href="https://www.youtube.com/"]',
+      '.ytd-guide-entry-renderer[href="/"]',
+      '.ytd-guide-entry-renderer[href^="/?"]',
+      '.ytd-mini-guide-entry-renderer[href="/"]',
+      '.ytd-mini-guide-entry-renderer[href^="/?"]',
     ],
-    "hidePlayerNextbutton": [
-      ".ytp-next-button.ytp-button"
+    hideSideNavBarSubsButton: [
+      '.ytd-guide-entry-renderer[href*="https://www.youtube.com/feed/subscriptions"]',
+      '.ytd-mini-guide-entry-renderer[href*="https://www.youtube.com/feed/subscriptions"]',
+      '.ytd-guide-entry-renderer[href*="/feed/subscriptions"]',
+      '.ytd-mini-guide-entry-renderer[href*="/feed/subscriptions"]',
     ],
-    "hidePlayerVolumenArea": [
-      ".ytp-volume-area"
+    hideSideNavBarHistoryButton: [
+      '.ytd-guide-entry-renderer[href*="https://www.youtube.com/feed/history"]',
+      '.ytd-mini-guide-entry-renderer[href*="https://www.youtube.com/feed/history"]',
+      '.ytd-guide-entry-renderer[href*="/feed/history"]',
+      '.ytd-mini-guide-entry-renderer[href*="/feed/history"]',
     ],
-    "hidePaidVideoOverlay": [
-      ".ytp-paid-content-overlay"
+    hideSideNavBarPlaylistButton: [
+      '.ytd-guide-entry-renderer[href*="https://www.youtube.com/feed/playlists"]',
+      '.ytd-guide-entry-renderer[href*="/feed/playlists"]',
     ],
-    "hidePlayerConfig": [
-      ".ytp-settings-button.ytp-button"
+    hideSideNavBarTrendButton: [
+      '.ytd-guide-entry-renderer[href*="https://www.youtube.com/feed/trending"]',
+      '.ytd-guide-entry-renderer[href*="/feed/trending"]',
     ],
-    "hidePlayerPipButton": [
-      ".ytp-pip-button.ytp-button"
+    hideSideNavMusicButton: [
+      '.ytd-guide-entry-renderer[href*="https://www.youtube.com/channel/UC-9-kyTW8ZkZNDHQJ6FgpwQ"]',
+      '.ytd-guide-entry-renderer[href*="/channel/UC-9-kyTW8ZkZNDHQJ6FgpwQ"]',
     ],
-    "hidePlayerCineModeButton": [
-      ".ytp-size-button.ytp-button"
+    hideSideNavBarLivesButton: [
+      '.ytd-guide-entry-renderer[href*="https://www.youtube.com/channel/UC4R8DWoMoI7CAwX8_LjQHig"]',
+      '.ytd-guide-entry-renderer[href*="/channel/UC4R8DWoMoI7CAwX8_LjQHig"]',
     ],
-    "hideMiniSideNavBar": [
-      "ytd-mini-guide-renderer"
+    hideSideNavBarVideoGamesButton: [
+      '.ytd-guide-entry-renderer[href*="https://www.youtube.com/gaming"]',
+      '.ytd-guide-entry-renderer[href*="/gaming"]',
     ],
-    "hidePlayerCompleteScreenButton": [
-      ".ytp-fullscreen-button.ytp-button"
+    hideSideNavBarNewsButton: [
+      '.ytd-guide-entry-renderer[href*="https://www.youtube.com/channel/UCYfdidRxbB8Qhf0Nx7ioOYw"]',
+      '.ytd-guide-entry-renderer[href*="/channel/UCYfdidRxbB8Qhf0Nx7ioOYw"]',
     ],
-    "hidePlayerMiniPlayerButton": [
-      ".ytp-miniplayer-button.ytp-button"
+    hideSideNavBarSportsButton: [
+      '.ytd-guide-entry-renderer[href*="https://www.youtube.com/channel/UCEgdi0XIXXZ-qJOFPf4JSKw"]',
+      '.ytd-guide-entry-renderer[href*="/channel/UCEgdi0XIXXZ-qJOFPf4JSKw"]',
     ],
-    "hidePlayerTvButton": [
-      ".ytp-remote-button.ytp-button"
+    hideSideNavBarLearningButton: [
+      '.ytd-guide-entry-renderer[href*="https://www.youtube.com/channel/UCtFRv9O2AHqOZjjynzrv-xg"]',
+      '.ytd-guide-entry-renderer[href*="/channel/UCtFRv9O2AHqOZjjynzrv-xg"]',
     ],
-    "hidePlayerSubtitleButton": [
-      ".ytp-subtitles-button.ytp-button"
+    hideSideNavBarPodCastsButton: [
+      '.ytd-guide-entry-renderer[href*="https://www.youtube.com/podcasts"]',
+      '.ytd-guide-entry-renderer[href*="/podcasts"]',
     ],
-    "hidePlayerVideoTitle": [
-      "a.ytp-title-link"
+    hideSideNavMoviesButton: [
+      '.ytd-guide-entry-renderer[href*="https://www.youtube.com/feed/storefront"]',
+      '.ytd-guide-entry-renderer[href*="/feed/storefront"]',
     ],
-    "hidePlayerChannelIcon": [
-      "a.ytp-title-channel-logo"
+    hideSideNavHypeButton: [
+      '.ytd-guide-entry-renderer[href*="https://www.youtube.com/feed/hype"]',
+      '.ytd-guide-entry-renderer[href*="/feed/hype"]',
     ],
-    "hidePlayerYoutubeHeader": [
-      "a.ytp-youtube-button"
+    hideSideNavPlayablesButton: [
+      '.ytd-guide-entry-renderer[href*="https://www.youtube.com/feed/playables"]',
+      '.ytd-guide-entry-renderer[href*="/feed/playables"]',
     ],
-    "hidePlayerCards": [
-      ".ytp-cards-button",
-      ".ytp-cards-teaser"
+    hideSideNavMembershipsButton: [
+      '.ytd-guide-entry-renderer[href*="https://www.youtube.com/channel_memberships"]',
+      '.ytd-guide-entry-renderer[href*="/channel_memberships"]',
     ],
-    "hideSideNavBarShortButton": [
-      "ytd-mini-guide-entry-renderer[aria-label=\"Shorts\"]",
-      ".ytd-mini-guide-entry-renderer[title=\"Shorts\"]",
-      ".ytd-guide-entry-renderer[title=\"Shorts\"]"
+    hideSideNavBarWatchLaterButton: [
+      '.ytd-guide-entry-renderer[href*="https://www.youtube.com/playlist?list=WL"]',
+      '.ytd-guide-entry-renderer[href*="/playlist?list=WL"]',
     ],
-    "hideSideNavBarHomeButton": [
-      ".ytd-guide-entry-renderer[href=\"https://www.youtube.com/\"]",
-      ".ytd-mini-guide-entry-renderer[href=\"https://www.youtube.com/\"]",
-      ".ytd-guide-entry-renderer[href=\"/\"]",
-      ".ytd-guide-entry-renderer[href^=\"/?\"]",
-      ".ytd-mini-guide-entry-renderer[href=\"/\"]",
-      ".ytd-mini-guide-entry-renderer[href^=\"/?\"]"
+    hideSideNavBarLikedVideosButton: [
+      '.ytd-guide-entry-renderer[href*="https://www.youtube.com/playlist?list=LL"]',
+      '.ytd-guide-entry-renderer[href*="/playlist?list=LL"]',
     ],
-    "hideSideNavBarSubsButton": [
-      ".ytd-guide-entry-renderer[href*=\"https://www.youtube.com/feed/subscriptions\"]",
-      ".ytd-mini-guide-entry-renderer[href*=\"https://www.youtube.com/feed/subscriptions\"]",
-      ".ytd-guide-entry-renderer[href*=\"/feed/subscriptions\"]",
-      ".ytd-mini-guide-entry-renderer[href*=\"/feed/subscriptions\"]"
+    hideWatchCutButton: [
+      'ytd-watch-flexy button[aria-label^="Crop"]',
+      'ytd-watch-flexy button[aria-label^="Recortar"]',
+      'ytd-watch-flexy button[aria-label^="Ritaglia"]',
+      'ytd-watch-flexy button[aria-label^="Zuschneiden"]',
+      'ytd-watch-flexy button[aria-label^="Rogner"]',
+      'ytd-watch-flexy button[aria-label^="Bijsnijden"]',
+      'ytd-watch-flexy button[aria-label^="Ajustar"]',
+      'ytd-watch-flexy button[aria-label^="Récadrer"]',
+      'ytd-watch-flexy button[aria-label^="トリミング"]',
+      'ytd-watch-flexy button[aria-label^="자르기"]',
+      'ytd-watch-flexy button[aria-label^="裁剪"]',
+      'ytd-watch-flexy button[aria-label^="Cortar"]',
+      'ytd-watch-flexy button[aria-label^="Beskär"]',
+      'ytd-watch-flexy button[aria-label^="Clip"]',
+      'ytd-watch-flexy button[aria-label^="Create clip"]',
+      'ytd-watch-flexy button[aria-label^="Make clip"]',
+      'ytd-watch-flexy button[aria-label^="Crear clip"]',
+      'ytd-watch-flexy button[aria-label^="Hacer clip"]',
+      'ytd-watch-flexy button[aria-label^="Créer un clip"]',
+      'ytd-watch-flexy button[aria-label^="Créer une vidéo courte"]',
+      'ytd-watch-flexy button[aria-label^="Clip erstellen"]',
+      'ytd-watch-flexy button[aria-label^="Crea clip"]',
+      'ytd-watch-flexy button[aria-label^="Skapa klipp"]',
+      'ytd-watch-flexy button[aria-label^="Creați clip"]',
+      'ytd-watch-flexy button[aria-label^="Maak clip"]',
+      'ytd-watch-flexy button[aria-label^="Klip oluştur"]',
+      'ytd-watch-flexy button[aria-label^="クリップ作成"]',
+      'ytd-watch-flexy button[aria-label^="클립 만들기"]',
+      'ytd-watch-flexy button[aria-label^="创建剪辑"]',
     ],
-    "hideSideNavBarHistoryButton": [
-      ".ytd-guide-entry-renderer[href*=\"https://www.youtube.com/feed/history\"]",
-      ".ytd-mini-guide-entry-renderer[href*=\"https://www.youtube.com/feed/history\"]",
-      ".ytd-guide-entry-renderer[href*=\"/feed/history\"]",
-      ".ytd-mini-guide-entry-renderer[href*=\"/feed/history\"]"
+    hideWatchAskButton: ["button-view-model.you-chat-entrypoint-button"],
+    hideWatchAdsButton: [
+      'ytd-watch-flexy button[aria-label^="Remove ads"]',
+      'ytd-watch-flexy button[aria-label^="Quitar anuncios"]',
+      'ytd-watch-flexy button[aria-label^="Saltar anuncios"]',
+      'ytd-watch-flexy button[aria-label^="Eliminar anuncios"]',
+      'ytd-watch-flexy button[aria-label^="Suprimir anuncios"]',
+      'ytd-watch-flexy button[aria-label^="Rimuovi annunci"]',
+      'ytd-watch-flexy button[aria-label^="Anzeigen entfernen"]',
+      'ytd-watch-flexy button[aria-label^="Remover anúncios"]',
+      'ytd-watch-flexy button[aria-label^="Hapus iklan"]',
+      'ytd-watch-flexy button[aria-label^="Eliminar publicidade"]',
+      'ytd-watch-flexy button[aria-label^="Reklamları kaldır"]',
+      'ytd-watch-flexy button[aria-label^="Убрать рекламу"]',
+      'ytd-watch-flexy button[aria-label^="Bỏ quảng cáo"]',
+      'ytd-watch-flexy button[aria-label^="删除广告"]',
+      'ytd-watch-flexy button[aria-label^="광고 제거"]',
     ],
-    "hideSideNavBarPlaylistButton": [
-      ".ytd-guide-entry-renderer[href*=\"https://www.youtube.com/feed/playlists\"]",
-      ".ytd-guide-entry-renderer[href*=\"/feed/playlists\"]"
+    hideWatchSaveButton: [
+      'ytd-watch-flexy button[aria-label^="Save"]',
+      'ytd-watch-flexy button[aria-label^="Guardar"]',
+      'ytd-watch-flexy button[aria-label^="Enregistrer"]',
+      'ytd-watch-flexy button[aria-label^="Speichern"]',
+      'ytd-watch-flexy button[aria-label^="Salvar"]',
+      'ytd-watch-flexy button[aria-label^="Simpan"]',
+      'ytd-watch-flexy button[aria-label^="Kaydet"]',
+      'ytd-watch-flexy button[aria-label^="Salva"]',
+      'ytd-watch-flexy button[aria-label^="Uložit"]',
+      'ytd-watch-flexy button[aria-label^="Mentés"]',
+      'ytd-watch-flexy button[aria-label^="Sauvegarder"]',
+      'ytd-watch-flexy button[aria-label^="保存"]',
+      'ytd-watch-flexy button[aria-label^="저장"]',
+      'ytd-watch-flexy button[aria-label^="Add to playlist"]',
+      'ytd-watch-flexy button[aria-label^="Agregar a la lista de reproducción"]',
+      'ytd-watch-flexy button[aria-label^="Añadir a la lista de reproducción"]',
+      'ytd-watch-flexy button[aria-label^="Ajouter à la playlist"]',
+      'ytd-watch-flexy button[aria-label^="Zur Playlist hinzufügen"]',
+      'ytd-watch-flexy button[aria-label^="Adicionar à playlist"]',
+      'ytd-watch-flexy button[aria-label^="Tambahkan ke playlist"]',
+      'ytd-watch-flexy button[aria-label^="Oynatma listesine ekle"]',
+      'ytd-watch-flexy button[aria-label^="Aggiungi alla playlist"]',
+      'ytd-watch-flexy button[aria-label^="Přidat do playlistu"]',
+      'ytd-watch-flexy button[aria-label^="Hozzáadás a lejátszási listához"]',
+      'ytd-watch-flexy button[aria-label^="保存到播放列表"]',
+      'ytd-watch-flexy button[aria-label^="재생목록에 추가"]',
+      'ytd-watch-flexy button[aria-label^="Add"]',
+      'ytd-watch-flexy button[aria-label^="Agregar"]',
+      'ytd-watch-flexy button[aria-label^="Añadir"]',
+      'ytd-watch-flexy button[aria-label^="Ajouter"]',
+      'ytd-watch-flexy button[aria-label^="Zur"]',
+      'ytd-watch-flexy button[aria-label^="Adicionar"]',
+      'ytd-watch-flexy button[aria-label^="Tambahkan"]',
+      'ytd-watch-flexy button[aria-label^="Oynatma"]',
+      'ytd-watch-flexy button[aria-label^="Aggiungi"]',
+      'ytd-watch-flexy button[aria-label^="Přidat"]',
+      'ytd-watch-flexy button[aria-label^="Hozzáadás"]',
+      'ytd-watch-flexy button[aria-label^="保存到"]',
+      'ytd-watch-flexy button[aria-label^="재생목록에"]',
     ],
-    "hideSideNavBarTrendButton": [
-      ".ytd-guide-entry-renderer[href*=\"https://www.youtube.com/feed/trending\"]",
-      ".ytd-guide-entry-renderer[href*=\"/feed/trending\"]"
+    hideWatchFlexibleBtns: ["ytd-watch-metadata #flexible-item-buttons"],
+    hideWatchReportButton: [
+      'ytd-watch-flexy button[aria-label^="Report"]',
+      'ytd-watch-flexy button[aria-label^="Reportar"]',
+      'ytd-watch-flexy button[aria-label^="Denunciar"]',
+      'ytd-watch-flexy button[aria-label^="Signalement"]',
+      'ytd-watch-flexy button[aria-label^="Melden"]',
+      'ytd-watch-flexy button[aria-label^="Segnala"]',
+      'ytd-watch-flexy button[aria-label^="Bildir"]',
+      'ytd-watch-flexy button[aria-label^="Segnalar"]',
+      'ytd-watch-flexy button[aria-label^="Segnala contenuto"]',
+      'ytd-watch-flexy button[aria-label^="Denunciar conteúdo"]',
+      'ytd-watch-flexy button[aria-label^="รายงาน"]',
+      'ytd-watch-flexy button[aria-label^="Báo cáo"]',
+      'ytd-watch-flexy button[aria-label^="举报"]',
+      'ytd-watch-flexy button[aria-label^="신고"]',
+      'ytd-watch-flexy button[aria-label^="報告"]',
     ],
-    "hideSideNavMusicButton": [
-      ".ytd-guide-entry-renderer[href*=\"https://www.youtube.com/channel/UC-9-kyTW8ZkZNDHQJ6FgpwQ\"]",
-      ".ytd-guide-entry-renderer[href*=\"/channel/UC-9-kyTW8ZkZNDHQJ6FgpwQ\"]"
+    hideWatchThanksButton: [
+      'ytd-watch-flexy button[aria-label^="Thanks"]',
+      'ytd-watch-flexy button[aria-label^="Thank"]',
+      'ytd-watch-flexy button[aria-label^="Gracias"]',
+      'ytd-watch-flexy button[aria-label^="Obrigado"]',
+      'ytd-watch-flexy button[aria-label^="Merci"]',
+      'ytd-watch-flexy button[aria-label^="Danke"]',
+      'ytd-watch-flexy button[aria-label^="Grazie"]',
+      'ytd-watch-flexy button[aria-label^="Bedankt"]',
+      'ytd-watch-flexy button[aria-label^="Terima kasih"]',
+      'ytd-watch-flexy button[aria-label^="Teşekkür"]',
+      'ytd-watch-flexy button[aria-label^="Спасибо"]',
+      'ytd-watch-flexy button[aria-label^="Kiitos"]',
+      'ytd-watch-flexy button[aria-label^="감사"]',
+      'ytd-watch-flexy button[aria-label^="谢谢"]',
     ],
-    "hideSideNavBarLivesButton": [
-      ".ytd-guide-entry-renderer[href*=\"https://www.youtube.com/channel/UC4R8DWoMoI7CAwX8_LjQHig\"]",
-      ".ytd-guide-entry-renderer[href*=\"/channel/UC4R8DWoMoI7CAwX8_LjQHig\"]"
+    hideWatchShareButton: [
+      'ytd-watch-flexy button[aria-label^="Share"]',
+      'ytd-watch-flexy button[aria-label^="Compartir"]',
+      'ytd-watch-flexy button[aria-label^="Partager"]',
+      'ytd-watch-flexy button[aria-label^="Teilen"]',
+      'ytd-watch-flexy button[aria-label^="Condividi"]',
+      'ytd-watch-flexy button[aria-label^="Compartilhar"]',
+      'ytd-watch-flexy button[aria-label^="Kongsi"]',
+      'ytd-watch-flexy button[aria-label^="Bagikan"]',
+      'ytd-watch-flexy button[aria-label^="Podijeli"]',
+      'ytd-watch-flexy button[aria-label^="Delen"]',
+      'ytd-watch-flexy button[aria-label^="Paylaş"]',
+      'ytd-watch-flexy button[aria-label^="Jaa"]',
+      'ytd-watch-flexy button[aria-label^="Dela"]',
+      'ytd-watch-flexy button[aria-label^="Chia sẻ"]',
+      'ytd-watch-flexy button[aria-label^="共有"]',
+      'ytd-watch-flexy button[aria-label^="공유"]',
+      'ytd-watch-flexy button[aria-label^="แชร์"]',
     ],
-    "hideSideNavBarVideoGamesButton": [
-      ".ytd-guide-entry-renderer[href*=\"https://www.youtube.com/gaming\"]",
-      ".ytd-guide-entry-renderer[href*=\"/gaming\"]"
+    hideWatchLikeAndDislikeButton: ["segmented-like-dislike-button-view-model"],
+    hideSideNavBarVideosButton: ['.ytd-guide-entry-renderer[href*="/content"]'],
+    hideSideNavBarChannelButton: [
+      '.ytd-guide-entry-renderer[href*="https://studio.youtube.com/channel/"]',
+      '.ytd-guide-entry-renderer[title*="Tu canal"]',
+      '.ytd-mini-guide-entry-renderer[title*="Tu canal"]',
+      '.ytd-guide-entry-renderer[title*="Your channel"]',
+      '.ytd-mini-guide-entry-renderer[title*="Your channel"]',
+      '.ytd-guide-entry-renderer[title*="Váš kanál"]',
+      '.ytd-mini-guide-entry-renderer[title*="Váš kanál"]',
+      '.ytd-guide-entry-renderer[title*="Dein Kanal"]',
+      '.ytd-mini-guide-entry-renderer[title*="Dein Kanal"]',
+      '.ytd-guide-entry-renderer[title*="Το κανάλι σας"]',
+      '.ytd-mini-guide-entry-renderer[title*="Το κανάλι σας"]',
+      '.ytd-guide-entry-renderer[title*="Votre chaîne"]',
+      '.ytd-mini-guide-entry-renderer[title*="Votre chaîne"]',
+      '.ytd-guide-entry-renderer[title*="Il tuo canale"]',
+      '.ytd-mini-guide-entry-renderer[title*="Il tuo canale"]',
+      '.ytd-guide-entry-renderer[title*="あなたのチャンネル"]',
+      '.ytd-mini-guide-entry-renderer[title*="あなたのチャンネル"]',
+      '.ytd-guide-entry-renderer[title*="내 채널"]',
+      '.ytd-mini-guide-entry-renderer[title*="내 채널"]',
+      '.ytd-guide-entry-renderer[title*="Jouw kanaal"]',
+      '.ytd-mini-guide-entry-renderer[title*="Jouw kanaal"]',
+      '.ytd-guide-entry-renderer[title*="Seu canal"]',
+      '.ytd-mini-guide-entry-renderer[title*="Seu canal"]',
+      '.ytd-guide-entry-renderer[title*="Ваш канал"]',
+      '.ytd-mini-guide-entry-renderer[title*="Ваш канал"]',
+      '.ytd-guide-entry-renderer[title*="Kanalınız"]',
+      '.ytd-mini-guide-entry-renderer[title*="Kanalınız"]',
+      '.ytd-guide-entry-renderer[title*="کانال شما"]',
+      '.ytd-mini-guide-entry-renderer[title*="کانال شما"]',
     ],
-    "hideSideNavBarNewsButton": [
-      ".ytd-guide-entry-renderer[href*=\"https://www.youtube.com/channel/UCYfdidRxbB8Qhf0Nx7ioOYw\"]",
-      ".ytd-guide-entry-renderer[href*=\"/channel/UCYfdidRxbB8Qhf0Nx7ioOYw\"]"
+    hideSideNavDownloadButton: [
+      '.ytd-mini-guide-entry-renderer[href="https://www.youtube.com/feed/downloads"]',
+      '.ytd-guide-entry-renderer[href*="https://www.youtube.com/feed/downloads"]',
+      '.ytd-mini-guide-entry-renderer[href*="/feed/downloads"]',
+      '.ytd-guide-entry-renderer[href*="/feed/downloads"]',
     ],
-    "hideSideNavBarSportsButton": [
-      ".ytd-guide-entry-renderer[href*=\"https://www.youtube.com/channel/UCEgdi0XIXXZ-qJOFPf4JSKw\"]",
-      ".ytd-guide-entry-renderer[href*=\"/channel/UCEgdi0XIXXZ-qJOFPf4JSKw\"]"
+    hideChannelBanner: [
+      'ytd-browse[page-subtype="channels"] #page-header-banner',
     ],
-    "hideSideNavBarLearningButton": [
-      ".ytd-guide-entry-renderer[href*=\"https://www.youtube.com/channel/UCtFRv9O2AHqOZjjynzrv-xg\"]",
-      ".ytd-guide-entry-renderer[href*=\"/channel/UCtFRv9O2AHqOZjjynzrv-xg\"]"
+    hidePlayerBtnSleepTimer: [
+      '.ytp-menuitem[title*="temporizador"]',
+      '.ytp-menuitem[title*="sleep"][title*="timer"]',
+      '.ytp-menuitem[title*="sono"][title*="timer"]',
+      '.ytp-menuitem[title*="sommeil"]',
+      '.ytp-menuitem[title*="slaaptimer"]',
+      '.ytp-menuitem[title*="schlaf"][title*="timer"]',
+      '.ytp-menuitem[title*="타이머"]',
+      '.ytp-menuitem[title*="수면"][title*="타이머"]',
+      '.ytp-menuitem[title*="таймер"]',
+      '.ytp-menuitem[title*="uyku"]',
+      '.ytp-menuitem[title*="ύπνου"]',
+      '.ytp-menuitem[title*="temporizzatore"]',
     ],
-    "hideSideNavBarPodCastsButton": [
-      ".ytd-guide-entry-renderer[href*=\"https://www.youtube.com/podcasts\"]",
-      ".ytd-guide-entry-renderer[href*=\"/podcasts\"]"
+    hidePlayerBtnAmbientMode: [
+      '.ytp-menuitem[title*="ambiente"]:not([re-yt])',
+      '.ytp-menuitem[title*="iluminacion"]:not([re-yt])',
+      '.ytp-menuitem[title*="cinematografico"]:not([re-yt])',
+      '.ytp-menuitem[title*="cinematografica"]:not([re-yt])',
+      '.ytp-menuitem[title*="ambient"]:not([re-yt])',
+      '.ytp-menuitem[title*="ambiente video"]:not([re-yt])',
+      '.ytp-menuitem[title*="ambiances"]:not([re-yt])',
+      '.ytp-menuitem[title*="umgebung"]:not([re-yt])',
+      '.ytp-menuitem[title*="環境"]:not([re-yt])',
+      '.ytp-menuitem[title*="환경"]:not([re-yt])',
+      '.ytp-menuitem[title*="Окружение"]:not([re-yt])',
+      '.ytp-menuitem[title*="Çevre"]:not([re-yt])',
+      '.ytp-menuitem[title*="Περιβάλλον"]:not([re-yt])',
+      '.ytp-menuitem[title*="ambiente sonoro"]:not([re-yt])',
+      '.ytp-menuitem[title*="ambiance"]:not([re-yt])',
     ],
-    "hideSideNavMoviesButton": [
-      ".ytd-guide-entry-renderer[href*=\"https://www.youtube.com/feed/storefront\"]",
-      ".ytd-guide-entry-renderer[href*=\"/feed/storefront\"]"
+    hidePlayerBtnQuality: [
+      '.ytp-menuitem[title*="calidad"]',
+      '.ytp-menuitem[title*="quality"]',
+      '.ytp-menuitem[title*="qualité"]',
+      '.ytp-menuitem[title*="qualität"]',
+      '.ytp-menuitem[title*="qualità"]',
+      '.ytp-menuitem[title*="kwaliteit"]',
+      '.ytp-menuitem[title*="画質"]',
+      '.ytp-menuitem[title*="画質設定"]',
+      '.ytp-menuitem[title*="화질"]',
+      '.ytp-menuitem[title*="kачество"]',
+      '.ytp-menuitem[title*="kalite"]',
+      '.ytp-menuitem[title*="calitate"]',
+      '.ytp-menuitem[title*="Ποιότητα"]',
+      '.ytp-menuitem[title*="kwaliteit video"]',
     ],
-    "hideSideNavHypeButton": [
-      ".ytd-guide-entry-renderer[href*=\"https://www.youtube.com/feed/hype\"]",
-      ".ytd-guide-entry-renderer[href*=\"/feed/hype\"]"
+    hidePlayerBtnSpeed: [
+      '.ytp-menuitem[title*="velocidad"]',
+      '.ytp-menuitem[title*="speed"]',
+      '.ytp-menuitem[title*="playback"][title*="speed"]',
+      '.ytp-menuitem[title*="playback"][title*="rate"]',
+      '.ytp-menuitem[title*="vitesse"]',
+      '.ytp-menuitem[title*="tempo"]',
+      '.ytp-menuitem[title*="geschwindigkeit"]',
+      '.ytp-menuitem[title*="速度"]',
+      '.ytp-menuitem[title*="속도"]',
+      '.ytp-menuitem[title*="скорость"]',
+      '.ytp-menuitem[title*="hız"]',
+      '.ytp-menuitem[title*="ταχύτητα"]',
+      '.ytp-menuitem[title*="velocità"]',
+      '.ytp-menuitem[title*="viteză"]',
+      '.ytp-menuitem[title*="snelheid"]',
     ],
-    "hideSideNavPlayablesButton": [
-      ".ytd-guide-entry-renderer[href*=\"https://www.youtube.com/feed/playables\"]",
-      ".ytd-guide-entry-renderer[href*=\"/feed/playables\"]"
+    hidePlayerBtnAnnotations: [
+      '.ytp-menuitem[title*="anotaciones"]',
+      '.ytp-menuitem[title*="annotations"]',
+      '.ytp-menuitem[title*="annotations vidéo"]',
+      '.ytp-menuitem[title*="anmerkungen"]',
+      '.ytp-menuitem[title*="annotazioni"]',
+      '.ytp-menuitem[title*="aantekeningen"]',
+      '.ytp-menuitem[title*="注釈"]',
+      '.ytp-menuitem[title*="주석"]',
+      '.ytp-menuitem[title*="aннотации"]',
+      '.ytp-menuitem[title*="açıklamalar"]',
+      '.ytp-menuitem[title*="Σχόλια"]',
+      '.ytp-menuitem[title*="anotace"]',
+      '.ytp-menuitem[title*="notas"]',
     ],
-    "hideSideNavMembershipsButton": [
-      ".ytd-guide-entry-renderer[href*=\"https://www.youtube.com/channel_memberships\"]",
-      ".ytd-guide-entry-renderer[href*=\"/channel_memberships\"]"
+    hidePlayerBtnSubtitles: [
+      '.ytp-menuitem[title*="subtitulos"]',
+      '.ytp-menuitem[title*="subtitles"]',
+      '.ytp-menuitem[title*="sous-titres"]',
+      '.ytp-menuitem[title*="untertitel"]',
+      '.ytp-menuitem[title*="sottotitoli"]',
+      '.ytp-menuitem[title*="ondertitels"]',
+      '.ytp-menuitem[title*="字幕"]',
+      '.ytp-menuitem[title*="자막"]',
+      '.ytp-menuitem[title*="Субтитры"]',
+      '.ytp-menuitem[title*="Altyazılar"]',
+      '.ytp-menuitem[title*="Υπότιτλοι"]',
+      '.ytp-menuitem[title*="ondertiteling"]',
+      '.ytp-menuitem[title*="subtitrări"]',
     ],
-    "hideSideNavBarWatchLaterButton": [
-      ".ytd-guide-entry-renderer[href*=\"https://www.youtube.com/playlist?list=WL\"]",
-      ".ytd-guide-entry-renderer[href*=\"/playlist?list=WL\"]"
+    hidePlayerBtnBalanceVolume: [
+      '.ytp-menuitem[title*="volumen estable"]',
+      '.ytp-menuitem[title*="stable volume"]',
+      '.ytp-menuitem[title*="volume stable"]',
+      '.ytp-menuitem[title*="stabiles Lautstärke"]',
+      '.ytp-menuitem[title*="volume stabile"]',
+      '.ytp-menuitem[title*="stabiel volume"]',
+      '.ytp-menuitem[title*="安定した音量"]',
+      '.ytp-menuitem[title*="안정된 볼륨"]',
+      '.ytp-menuitem[title*="Стабильная громкость"]',
+      '.ytp-menuitem[title*="sabit ses"]',
+      '.ytp-menuitem[title*="Ήχος σταθερός"]',
+      '.ytp-menuitem[title*="volume stabil"]',
+      '.ytp-menuitem[title*="volumen stabil"]',
     ],
-    "hideSideNavBarLikedVideosButton": [
-      ".ytd-guide-entry-renderer[href*=\"https://www.youtube.com/playlist?list=LL\"]",
-      ".ytd-guide-entry-renderer[href*=\"/playlist?list=LL\"]"
+    hidePlayerBtnForceVoices: [
+      '.ytp-menuitem[title*="voz"]',
+      '.ytp-menuitem[title*="voces"]',
+      '.ytp-menuitem[title*="voice"]',
+      '.ytp-menuitem[title*="voices"]',
+      '.ytp-menuitem[title*="voix"]',
+      '.ytp-menuitem[title*="stimmen"]',
+      '.ytp-menuitem[title*="voci"]',
+      '.ytp-menuitem[title*="stemmen"]',
+      '.ytp-menuitem[title*="音声"]',
+      '.ytp-menuitem[title*="ボイス"]',
+      '.ytp-menuitem[title*="음성"]',
+      '.ytp-menuitem[title*="Голос"]',
+      '.ytp-menuitem[title*="ses"]',
+      '.ytp-menuitem[title*="Φωνές"]',
+      '.ytp-menuitem[title*="voci audio"]',
     ],
-    "hideWatchCutButton": [
-      "ytd-watch-flexy button[aria-label^=\"Crop\"]",
-      "ytd-watch-flexy button[aria-label^=\"Recortar\"]",
-      "ytd-watch-flexy button[aria-label^=\"Ritaglia\"]",
-      "ytd-watch-flexy button[aria-label^=\"Zuschneiden\"]",
-      "ytd-watch-flexy button[aria-label^=\"Rogner\"]",
-      "ytd-watch-flexy button[aria-label^=\"Bijsnijden\"]",
-      "ytd-watch-flexy button[aria-label^=\"Ajustar\"]",
-      "ytd-watch-flexy button[aria-label^=\"Récadrer\"]",
-      "ytd-watch-flexy button[aria-label^=\"トリミング\"]",
-      "ytd-watch-flexy button[aria-label^=\"자르기\"]",
-      "ytd-watch-flexy button[aria-label^=\"裁剪\"]",
-      "ytd-watch-flexy button[aria-label^=\"Cortar\"]",
-      "ytd-watch-flexy button[aria-label^=\"Beskär\"]",
-      "ytd-watch-flexy button[aria-label^=\"Clip\"]",
-      "ytd-watch-flexy button[aria-label^=\"Create clip\"]",
-      "ytd-watch-flexy button[aria-label^=\"Make clip\"]",
-      "ytd-watch-flexy button[aria-label^=\"Crear clip\"]",
-      "ytd-watch-flexy button[aria-label^=\"Hacer clip\"]",
-      "ytd-watch-flexy button[aria-label^=\"Créer un clip\"]",
-      "ytd-watch-flexy button[aria-label^=\"Créer une vidéo courte\"]",
-      "ytd-watch-flexy button[aria-label^=\"Clip erstellen\"]",
-      "ytd-watch-flexy button[aria-label^=\"Crea clip\"]",
-      "ytd-watch-flexy button[aria-label^=\"Skapa klipp\"]",
-      "ytd-watch-flexy button[aria-label^=\"Creați clip\"]",
-      "ytd-watch-flexy button[aria-label^=\"Maak clip\"]",
-      "ytd-watch-flexy button[aria-label^=\"Klip oluştur\"]",
-      "ytd-watch-flexy button[aria-label^=\"クリップ作成\"]",
-      "ytd-watch-flexy button[aria-label^=\"클립 만들기\"]",
-      "ytd-watch-flexy button[aria-label^=\"创建剪辑\"]"
-    ],
-    "hideWatchAskButton": [
-      "button-view-model.you-chat-entrypoint-button"
-    ],
-    "hideWatchAdsButton": [
-      "ytd-watch-flexy button[aria-label^=\"Remove ads\"]",
-      "ytd-watch-flexy button[aria-label^=\"Quitar anuncios\"]",
-      "ytd-watch-flexy button[aria-label^=\"Saltar anuncios\"]",
-      "ytd-watch-flexy button[aria-label^=\"Eliminar anuncios\"]",
-      "ytd-watch-flexy button[aria-label^=\"Suprimir anuncios\"]",
-      "ytd-watch-flexy button[aria-label^=\"Rimuovi annunci\"]",
-      "ytd-watch-flexy button[aria-label^=\"Anzeigen entfernen\"]",
-      "ytd-watch-flexy button[aria-label^=\"Remover anúncios\"]",
-      "ytd-watch-flexy button[aria-label^=\"Hapus iklan\"]",
-      "ytd-watch-flexy button[aria-label^=\"Eliminar publicidade\"]",
-      "ytd-watch-flexy button[aria-label^=\"Reklamları kaldır\"]",
-      "ytd-watch-flexy button[aria-label^=\"Убрать рекламу\"]",
-      "ytd-watch-flexy button[aria-label^=\"Bỏ quảng cáo\"]",
-      "ytd-watch-flexy button[aria-label^=\"删除广告\"]",
-      "ytd-watch-flexy button[aria-label^=\"광고 제거\"]"
-    ],
-    "hideWatchSaveButton": [
-      "ytd-watch-flexy button[aria-label^=\"Save\"]",
-      "ytd-watch-flexy button[aria-label^=\"Guardar\"]",
-      "ytd-watch-flexy button[aria-label^=\"Enregistrer\"]",
-      "ytd-watch-flexy button[aria-label^=\"Speichern\"]",
-      "ytd-watch-flexy button[aria-label^=\"Salvar\"]",
-      "ytd-watch-flexy button[aria-label^=\"Simpan\"]",
-      "ytd-watch-flexy button[aria-label^=\"Kaydet\"]",
-      "ytd-watch-flexy button[aria-label^=\"Salva\"]",
-      "ytd-watch-flexy button[aria-label^=\"Uložit\"]",
-      "ytd-watch-flexy button[aria-label^=\"Mentés\"]",
-      "ytd-watch-flexy button[aria-label^=\"Sauvegarder\"]",
-      "ytd-watch-flexy button[aria-label^=\"保存\"]",
-      "ytd-watch-flexy button[aria-label^=\"저장\"]",
-      "ytd-watch-flexy button[aria-label^=\"Add to playlist\"]",
-      "ytd-watch-flexy button[aria-label^=\"Agregar a la lista de reproducción\"]",
-      "ytd-watch-flexy button[aria-label^=\"Añadir a la lista de reproducción\"]",
-      "ytd-watch-flexy button[aria-label^=\"Ajouter à la playlist\"]",
-      "ytd-watch-flexy button[aria-label^=\"Zur Playlist hinzufügen\"]",
-      "ytd-watch-flexy button[aria-label^=\"Adicionar à playlist\"]",
-      "ytd-watch-flexy button[aria-label^=\"Tambahkan ke playlist\"]",
-      "ytd-watch-flexy button[aria-label^=\"Oynatma listesine ekle\"]",
-      "ytd-watch-flexy button[aria-label^=\"Aggiungi alla playlist\"]",
-      "ytd-watch-flexy button[aria-label^=\"Přidat do playlistu\"]",
-      "ytd-watch-flexy button[aria-label^=\"Hozzáadás a lejátszási listához\"]",
-      "ytd-watch-flexy button[aria-label^=\"保存到播放列表\"]",
-      "ytd-watch-flexy button[aria-label^=\"재생목록에 추가\"]",
-      "ytd-watch-flexy button[aria-label^=\"Add\"]",
-      "ytd-watch-flexy button[aria-label^=\"Agregar\"]",
-      "ytd-watch-flexy button[aria-label^=\"Añadir\"]",
-      "ytd-watch-flexy button[aria-label^=\"Ajouter\"]",
-      "ytd-watch-flexy button[aria-label^=\"Zur\"]",
-      "ytd-watch-flexy button[aria-label^=\"Adicionar\"]",
-      "ytd-watch-flexy button[aria-label^=\"Tambahkan\"]",
-      "ytd-watch-flexy button[aria-label^=\"Oynatma\"]",
-      "ytd-watch-flexy button[aria-label^=\"Aggiungi\"]",
-      "ytd-watch-flexy button[aria-label^=\"Přidat\"]",
-      "ytd-watch-flexy button[aria-label^=\"Hozzáadás\"]",
-      "ytd-watch-flexy button[aria-label^=\"保存到\"]",
-      "ytd-watch-flexy button[aria-label^=\"재생목록에\"]"
-    ],
-    "hideWatchFlexibleBtns": [
-      "ytd-watch-metadata #flexible-item-buttons"
-    ],
-    "hideWatchReportButton": [
-      "ytd-watch-flexy button[aria-label^=\"Report\"]",
-      "ytd-watch-flexy button[aria-label^=\"Reportar\"]",
-      "ytd-watch-flexy button[aria-label^=\"Denunciar\"]",
-      "ytd-watch-flexy button[aria-label^=\"Signalement\"]",
-      "ytd-watch-flexy button[aria-label^=\"Melden\"]",
-      "ytd-watch-flexy button[aria-label^=\"Segnala\"]",
-      "ytd-watch-flexy button[aria-label^=\"Bildir\"]",
-      "ytd-watch-flexy button[aria-label^=\"Segnalar\"]",
-      "ytd-watch-flexy button[aria-label^=\"Segnala contenuto\"]",
-      "ytd-watch-flexy button[aria-label^=\"Denunciar conteúdo\"]",
-      "ytd-watch-flexy button[aria-label^=\"รายงาน\"]",
-      "ytd-watch-flexy button[aria-label^=\"Báo cáo\"]",
-      "ytd-watch-flexy button[aria-label^=\"举报\"]",
-      "ytd-watch-flexy button[aria-label^=\"신고\"]",
-      "ytd-watch-flexy button[aria-label^=\"報告\"]"
-    ],
-    "hideWatchThanksButton": [
-      "ytd-watch-flexy button[aria-label^=\"Thanks\"]",
-      "ytd-watch-flexy button[aria-label^=\"Thank\"]",
-      "ytd-watch-flexy button[aria-label^=\"Gracias\"]",
-      "ytd-watch-flexy button[aria-label^=\"Obrigado\"]",
-      "ytd-watch-flexy button[aria-label^=\"Merci\"]",
-      "ytd-watch-flexy button[aria-label^=\"Danke\"]",
-      "ytd-watch-flexy button[aria-label^=\"Grazie\"]",
-      "ytd-watch-flexy button[aria-label^=\"Bedankt\"]",
-      "ytd-watch-flexy button[aria-label^=\"Terima kasih\"]",
-      "ytd-watch-flexy button[aria-label^=\"Teşekkür\"]",
-      "ytd-watch-flexy button[aria-label^=\"Спасибо\"]",
-      "ytd-watch-flexy button[aria-label^=\"Kiitos\"]",
-      "ytd-watch-flexy button[aria-label^=\"감사\"]",
-      "ytd-watch-flexy button[aria-label^=\"谢谢\"]"
-    ],
-    "hideWatchShareButton": [
-      "ytd-watch-flexy button[aria-label^=\"Share\"]",
-      "ytd-watch-flexy button[aria-label^=\"Compartir\"]",
-      "ytd-watch-flexy button[aria-label^=\"Partager\"]",
-      "ytd-watch-flexy button[aria-label^=\"Teilen\"]",
-      "ytd-watch-flexy button[aria-label^=\"Condividi\"]",
-      "ytd-watch-flexy button[aria-label^=\"Compartilhar\"]",
-      "ytd-watch-flexy button[aria-label^=\"Kongsi\"]",
-      "ytd-watch-flexy button[aria-label^=\"Bagikan\"]",
-      "ytd-watch-flexy button[aria-label^=\"Podijeli\"]",
-      "ytd-watch-flexy button[aria-label^=\"Delen\"]",
-      "ytd-watch-flexy button[aria-label^=\"Paylaş\"]",
-      "ytd-watch-flexy button[aria-label^=\"Jaa\"]",
-      "ytd-watch-flexy button[aria-label^=\"Dela\"]",
-      "ytd-watch-flexy button[aria-label^=\"Chia sẻ\"]",
-      "ytd-watch-flexy button[aria-label^=\"共有\"]",
-      "ytd-watch-flexy button[aria-label^=\"공유\"]",
-      "ytd-watch-flexy button[aria-label^=\"แชร์\"]"
-    ],
-    "hideWatchLikeAndDislikeButton": [
-      "segmented-like-dislike-button-view-model"
-    ],
-    "hideSideNavBarVideosButton": [
-      ".ytd-guide-entry-renderer[href*=\"/content\"]"
-    ],
-    "hideSideNavBarChannelButton": [
-      ".ytd-guide-entry-renderer[href*=\"https://studio.youtube.com/channel/\"]",
-      ".ytd-guide-entry-renderer[title*=\"Tu canal\"]",
-      ".ytd-mini-guide-entry-renderer[title*=\"Tu canal\"]",
-      ".ytd-guide-entry-renderer[title*=\"Your channel\"]",
-      ".ytd-mini-guide-entry-renderer[title*=\"Your channel\"]",
-      ".ytd-guide-entry-renderer[title*=\"Váš kanál\"]",
-      ".ytd-mini-guide-entry-renderer[title*=\"Váš kanál\"]",
-      ".ytd-guide-entry-renderer[title*=\"Dein Kanal\"]",
-      ".ytd-mini-guide-entry-renderer[title*=\"Dein Kanal\"]",
-      ".ytd-guide-entry-renderer[title*=\"Το κανάλι σας\"]",
-      ".ytd-mini-guide-entry-renderer[title*=\"Το κανάλι σας\"]",
-      ".ytd-guide-entry-renderer[title*=\"Votre chaîne\"]",
-      ".ytd-mini-guide-entry-renderer[title*=\"Votre chaîne\"]",
-      ".ytd-guide-entry-renderer[title*=\"Il tuo canale\"]",
-      ".ytd-mini-guide-entry-renderer[title*=\"Il tuo canale\"]",
-      ".ytd-guide-entry-renderer[title*=\"あなたのチャンネル\"]",
-      ".ytd-mini-guide-entry-renderer[title*=\"あなたのチャンネル\"]",
-      ".ytd-guide-entry-renderer[title*=\"내 채널\"]",
-      ".ytd-mini-guide-entry-renderer[title*=\"내 채널\"]",
-      ".ytd-guide-entry-renderer[title*=\"Jouw kanaal\"]",
-      ".ytd-mini-guide-entry-renderer[title*=\"Jouw kanaal\"]",
-      ".ytd-guide-entry-renderer[title*=\"Seu canal\"]",
-      ".ytd-mini-guide-entry-renderer[title*=\"Seu canal\"]",
-      ".ytd-guide-entry-renderer[title*=\"Ваш канал\"]",
-      ".ytd-mini-guide-entry-renderer[title*=\"Ваш канал\"]",
-      ".ytd-guide-entry-renderer[title*=\"Kanalınız\"]",
-      ".ytd-mini-guide-entry-renderer[title*=\"Kanalınız\"]",
-      ".ytd-guide-entry-renderer[title*=\"کانال شما\"]",
-      ".ytd-mini-guide-entry-renderer[title*=\"کانال شما\"]"
-    ],
-    "hideSideNavDownloadButton": [
-      ".ytd-mini-guide-entry-renderer[href=\"https://www.youtube.com/feed/downloads\"]",
-      ".ytd-guide-entry-renderer[href*=\"https://www.youtube.com/feed/downloads\"]",
-      ".ytd-mini-guide-entry-renderer[href*=\"/feed/downloads\"]",
-      ".ytd-guide-entry-renderer[href*=\"/feed/downloads\"]"
-    ],
-    "hideChannelBanner": [
-      "ytd-browse[page-subtype=\"channels\"] #page-header-banner"
-    ],
-    "hidePlayerBtnSleepTimer": [
-      ".ytp-menuitem[title*=\"temporizador\"]",
-      ".ytp-menuitem[title*=\"sleep\"][title*=\"timer\"]",
-      ".ytp-menuitem[title*=\"sono\"][title*=\"timer\"]",
-      ".ytp-menuitem[title*=\"sommeil\"]",
-      ".ytp-menuitem[title*=\"slaaptimer\"]",
-      ".ytp-menuitem[title*=\"schlaf\"][title*=\"timer\"]",
-      ".ytp-menuitem[title*=\"타이머\"]",
-      ".ytp-menuitem[title*=\"수면\"][title*=\"타이머\"]",
-      ".ytp-menuitem[title*=\"таймер\"]",
-      ".ytp-menuitem[title*=\"uyku\"]",
-      ".ytp-menuitem[title*=\"ύπνου\"]",
-      ".ytp-menuitem[title*=\"temporizzatore\"]"
-    ],
-    "hidePlayerBtnAmbientMode": [
-      ".ytp-menuitem[title*=\"ambiente\"]:not([re-yt])",
-      ".ytp-menuitem[title*=\"iluminacion\"]:not([re-yt])",
-      ".ytp-menuitem[title*=\"cinematografico\"]:not([re-yt])",
-      ".ytp-menuitem[title*=\"cinematografica\"]:not([re-yt])",
-      ".ytp-menuitem[title*=\"ambient\"]:not([re-yt])",
-      ".ytp-menuitem[title*=\"ambiente video\"]:not([re-yt])",
-      ".ytp-menuitem[title*=\"ambiances\"]:not([re-yt])",
-      ".ytp-menuitem[title*=\"umgebung\"]:not([re-yt])",
-      ".ytp-menuitem[title*=\"環境\"]:not([re-yt])",
-      ".ytp-menuitem[title*=\"환경\"]:not([re-yt])",
-      ".ytp-menuitem[title*=\"Окружение\"]:not([re-yt])",
-      ".ytp-menuitem[title*=\"Çevre\"]:not([re-yt])",
-      ".ytp-menuitem[title*=\"Περιβάλλον\"]:not([re-yt])",
-      ".ytp-menuitem[title*=\"ambiente sonoro\"]:not([re-yt])",
-      ".ytp-menuitem[title*=\"ambiance\"]:not([re-yt])"
-    ],
-    "hidePlayerBtnQuality": [
-      ".ytp-menuitem[title*=\"calidad\"]",
-      ".ytp-menuitem[title*=\"quality\"]",
-      ".ytp-menuitem[title*=\"qualité\"]",
-      ".ytp-menuitem[title*=\"qualität\"]",
-      ".ytp-menuitem[title*=\"qualità\"]",
-      ".ytp-menuitem[title*=\"kwaliteit\"]",
-      ".ytp-menuitem[title*=\"画質\"]",
-      ".ytp-menuitem[title*=\"画質設定\"]",
-      ".ytp-menuitem[title*=\"화질\"]",
-      ".ytp-menuitem[title*=\"kачество\"]",
-      ".ytp-menuitem[title*=\"kalite\"]",
-      ".ytp-menuitem[title*=\"calitate\"]",
-      ".ytp-menuitem[title*=\"Ποιότητα\"]",
-      ".ytp-menuitem[title*=\"kwaliteit video\"]"
-    ],
-    "hidePlayerBtnSpeed": [
-      ".ytp-menuitem[title*=\"velocidad\"]",
-      ".ytp-menuitem[title*=\"speed\"]",
-      ".ytp-menuitem[title*=\"playback\"][title*=\"speed\"]",
-      ".ytp-menuitem[title*=\"playback\"][title*=\"rate\"]",
-      ".ytp-menuitem[title*=\"vitesse\"]",
-      ".ytp-menuitem[title*=\"tempo\"]",
-      ".ytp-menuitem[title*=\"geschwindigkeit\"]",
-      ".ytp-menuitem[title*=\"速度\"]",
-      ".ytp-menuitem[title*=\"속도\"]",
-      ".ytp-menuitem[title*=\"скорость\"]",
-      ".ytp-menuitem[title*=\"hız\"]",
-      ".ytp-menuitem[title*=\"ταχύτητα\"]",
-      ".ytp-menuitem[title*=\"velocità\"]",
-      ".ytp-menuitem[title*=\"viteză\"]",
-      ".ytp-menuitem[title*=\"snelheid\"]"
-    ],
-    "hidePlayerBtnAnnotations": [
-      ".ytp-menuitem[title*=\"anotaciones\"]",
-      ".ytp-menuitem[title*=\"annotations\"]",
-      ".ytp-menuitem[title*=\"annotations vidéo\"]",
-      ".ytp-menuitem[title*=\"anmerkungen\"]",
-      ".ytp-menuitem[title*=\"annotazioni\"]",
-      ".ytp-menuitem[title*=\"aantekeningen\"]",
-      ".ytp-menuitem[title*=\"注釈\"]",
-      ".ytp-menuitem[title*=\"주석\"]",
-      ".ytp-menuitem[title*=\"aннотации\"]",
-      ".ytp-menuitem[title*=\"açıklamalar\"]",
-      ".ytp-menuitem[title*=\"Σχόλια\"]",
-      ".ytp-menuitem[title*=\"anotace\"]",
-      ".ytp-menuitem[title*=\"notas\"]"
-    ],
-    "hidePlayerBtnSubtitles": [
-      ".ytp-menuitem[title*=\"subtitulos\"]",
-      ".ytp-menuitem[title*=\"subtitles\"]",
-      ".ytp-menuitem[title*=\"sous-titres\"]",
-      ".ytp-menuitem[title*=\"untertitel\"]",
-      ".ytp-menuitem[title*=\"sottotitoli\"]",
-      ".ytp-menuitem[title*=\"ondertitels\"]",
-      ".ytp-menuitem[title*=\"字幕\"]",
-      ".ytp-menuitem[title*=\"자막\"]",
-      ".ytp-menuitem[title*=\"Субтитры\"]",
-      ".ytp-menuitem[title*=\"Altyazılar\"]",
-      ".ytp-menuitem[title*=\"Υπότιτλοι\"]",
-      ".ytp-menuitem[title*=\"ondertiteling\"]",
-      ".ytp-menuitem[title*=\"subtitrări\"]"
-    ],
-    "hidePlayerBtnBalanceVolume": [
-      ".ytp-menuitem[title*=\"volumen estable\"]",
-      ".ytp-menuitem[title*=\"stable volume\"]",
-      ".ytp-menuitem[title*=\"volume stable\"]",
-      ".ytp-menuitem[title*=\"stabiles Lautstärke\"]",
-      ".ytp-menuitem[title*=\"volume stabile\"]",
-      ".ytp-menuitem[title*=\"stabiel volume\"]",
-      ".ytp-menuitem[title*=\"安定した音量\"]",
-      ".ytp-menuitem[title*=\"안정된 볼륨\"]",
-      ".ytp-menuitem[title*=\"Стабильная громкость\"]",
-      ".ytp-menuitem[title*=\"sabit ses\"]",
-      ".ytp-menuitem[title*=\"Ήχος σταθερός\"]",
-      ".ytp-menuitem[title*=\"volume stabil\"]",
-      ".ytp-menuitem[title*=\"volumen stabil\"]"
-    ],
-    "hidePlayerBtnForceVoices": [
-      ".ytp-menuitem[title*=\"voz\"]",
-      ".ytp-menuitem[title*=\"voces\"]",
-      ".ytp-menuitem[title*=\"voice\"]",
-      ".ytp-menuitem[title*=\"voices\"]",
-      ".ytp-menuitem[title*=\"voix\"]",
-      ".ytp-menuitem[title*=\"stimmen\"]",
-      ".ytp-menuitem[title*=\"voci\"]",
-      ".ytp-menuitem[title*=\"stemmen\"]",
-      ".ytp-menuitem[title*=\"音声\"]",
-      ".ytp-menuitem[title*=\"ボイス\"]",
-      ".ytp-menuitem[title*=\"음성\"]",
-      ".ytp-menuitem[title*=\"Голос\"]",
-      ".ytp-menuitem[title*=\"ses\"]",
-      ".ytp-menuitem[title*=\"Φωνές\"]",
-      ".ytp-menuitem[title*=\"voci audio\"]"
-    ],
-    "hideSearchYoutubeChips": [
-      "ytd-search-header-renderer"
-    ],
-    "hideRows": [
-      "ytd-browse[page-subtype=\"home\"] ytd-shelf-renderer",
-      "ytd-browse[page-subtype=\"home\"] grid-shelf-view-model",
-      "ytd-browse[page-subtype=\"home\"] ytd-rich-section-renderer",
-      "ytd-browse[page-subtype=\"home\"] ytd-reel-shelf-renderer",
+    hideSearchYoutubeChips: ["ytd-search-header-renderer"],
+    hideRows: [
+      'ytd-browse[page-subtype="home"] ytd-shelf-renderer',
+      'ytd-browse[page-subtype="home"] grid-shelf-view-model',
+      'ytd-browse[page-subtype="home"] ytd-rich-section-renderer',
+      'ytd-browse[page-subtype="home"] ytd-reel-shelf-renderer',
       "ytd-search ytd-shelf-renderer",
       "ytd-search grid-shelf-view-model",
       "ytd-search ytd-rich-section-renderer",
@@ -1248,228 +1120,191 @@
       "ytd-watch-grid ytd-shelf-renderer",
       "ytd-watch-grid grid-shelf-view-model",
       "ytd-watch-grid ytd-rich-section-renderer",
-      "ytd-watch-grid ytd-reel-shelf-renderer"
-    ]
+      "ytd-watch-grid ytd-reel-shelf-renderer",
+    ],
   },
-  "selectors": {
-    "dislikes": {
-      "watch": {
-        "buttonsContainer": [
+  selectors: {
+    dislikes: {
+      watch: {
+        buttonsContainer: [
           "segmented-like-dislike-button-view-model",
           "yt-player-quick-action-buttons",
-          "ytd-miniplayer ytd-playlist-panel-video-renderer[show-action-buttons] #action-buttons.ytd-playlist-panel-video-renderer"
+          "ytd-miniplayer ytd-playlist-panel-video-renderer[show-action-buttons] #action-buttons.ytd-playlist-panel-video-renderer",
         ],
-        "likeBtnContainer": [
+        likeBtnContainer: [
           "segmented-like-dislike-button-view-model like-button-view-model",
           "yt-player-quick-action-buttons like-button-view-model",
-          "ytd-miniplayer ytd-playlist-panel-video-renderer[show-action-buttons] #action-buttons.ytd-playlist-panel-video-renderer ytd-slim-metadata-toggle-button-renderer:nth-of-type(1)"
+          "ytd-miniplayer ytd-playlist-panel-video-renderer[show-action-buttons] #action-buttons.ytd-playlist-panel-video-renderer ytd-slim-metadata-toggle-button-renderer:nth-of-type(1)",
         ],
-        "likeBtn": [
+        likeBtn: [
           "segmented-like-dislike-button-view-model like-button-view-model button",
           "yt-player-quick-action-buttons like-button-view-model button",
-          "ytd-miniplayer ytd-playlist-panel-video-renderer[show-action-buttons] #action-buttons.ytd-playlist-panel-video-renderer ytd-slim-metadata-toggle-button-renderer:nth-of-type(1) button"
+          "ytd-miniplayer ytd-playlist-panel-video-renderer[show-action-buttons] #action-buttons.ytd-playlist-panel-video-renderer ytd-slim-metadata-toggle-button-renderer:nth-of-type(1) button",
         ],
-        "dislikeBtnContainer": [
+        dislikeBtnContainer: [
           "segmented-like-dislike-button-view-model dislike-button-view-model",
           "yt-player-quick-action-buttons dislike-button-view-model",
-          "ytd-miniplayer ytd-playlist-panel-video-renderer[show-action-buttons] #action-buttons.ytd-playlist-panel-video-renderer ytd-slim-metadata-toggle-button-renderer:nth-of-type(2)"
+          "ytd-miniplayer ytd-playlist-panel-video-renderer[show-action-buttons] #action-buttons.ytd-playlist-panel-video-renderer ytd-slim-metadata-toggle-button-renderer:nth-of-type(2)",
         ],
-        "dislikeBtn": [
+        dislikeBtn: [
           "segmented-like-dislike-button-view-model dislike-button-view-model button",
           "yt-player-quick-action-buttons dislike-button-view-model button",
-          "ytd-miniplayer ytd-playlist-panel-video-renderer[show-action-buttons] #action-buttons.ytd-playlist-panel-video-renderer ytd-slim-metadata-toggle-button-renderer:nth-of-type(2) button"
+          "ytd-miniplayer ytd-playlist-panel-video-renderer[show-action-buttons] #action-buttons.ytd-playlist-panel-video-renderer ytd-slim-metadata-toggle-button-renderer:nth-of-type(2) button",
         ],
-        "dislikeTextContainer": [
+        dislikeTextContainer: [
           ".ytSpecButtonShapeNextButtonTextContent",
           ".yt-spec-button-shape-next__button-text-content",
           "#text",
           "yt-formatted-string",
-          "span[role='text']"
+          "span[role='text']",
         ],
-        "likeTextContainer": [
+        likeTextContainer: [
           ".ytSpecButtonShapeNextButtonTextContent",
           ".yt-spec-button-shape-next__button-text-content",
           "#text",
           "yt-formatted-string",
-          "span[role='text']"
-        ]
+          "span[role='text']",
+        ],
       },
-      "shorts": {
-        "buttonsContainer": [
+      shorts: {
+        buttonsContainer: [
           "ytd-like-button-renderer",
-          "reel-action-bar-view-model"
+          "reel-action-bar-view-model",
         ],
-        "likeBtnContainer": [
+        likeBtnContainer: [
           "ytd-like-button-renderer #like-button",
-          "reel-action-bar-view-model like-button-view-model"
+          "reel-action-bar-view-model like-button-view-model",
         ],
-        "likeBtn": [
+        likeBtn: [
           "ytd-like-button-renderer #like-button button",
-          "reel-action-bar-view-model like-button-view-model button"
+          "reel-action-bar-view-model like-button-view-model button",
         ],
-        "dislikeBtnContainer": [
-          "ytd-like-button-renderer #dislike-button #dislike-button"
+        dislikeBtnContainer: [
+          "ytd-like-button-renderer #dislike-button #dislike-button",
         ],
-        "dislikeBtn": [
-          "ytd-like-button-renderer #dislike-button button"
-        ],
-        "dislikeTextContainer": [
+        dislikeBtn: ["ytd-like-button-renderer #dislike-button button"],
+        dislikeTextContainer: [
           ".ytSpecButtonShapeNextButtonTextContent",
           ".yt-spec-button-shape-next__button-text-content",
           "#text",
           "yt-formatted-string",
-          "span[role='text']"
+          "span[role='text']",
         ],
-        "likeTextContainer": [
+        likeTextContainer: [
           ".ytSpecButtonShapeNextButtonTextContent",
           ".yt-spec-button-shape-next__button-text-content",
           "#text",
           "yt-formatted-string",
-          "span[role='text']"
-        ]
-      }
+          "span[role='text']",
+        ],
+      },
     },
-    "ytLogoContainer": [
-      "MOBILE-TOPBAR-LOGO",
-      "YTD-TOPBAR-LOGO-RENDERER"
-    ],
-    "playerContainer": [
-      "ytd-player",
-      "#player-api"
-    ],
-    "buttonNotLogin": [
-      "a[href^='https://accounts.google.com/ServiceLogin']"
-    ],
-    "playerRightControlsLeft": [
+    ytLogoContainer: ["MOBILE-TOPBAR-LOGO", "YTD-TOPBAR-LOGO-RENDERER"],
+    playerContainer: ["ytd-player", "#player-api"],
+    buttonNotLogin: ["a[href^='https://accounts.google.com/ServiceLogin']"],
+    playerRightControlsLeft: [
       ".player-controls-top",
       ".top-row-buttons.ytmusic-player",
       "{this.playerSelector} .ytp-right-controls-left",
-      "{this.playerSelector} .ytp-right-controls"
+      "{this.playerSelector} .ytp-right-controls",
     ],
-    "playerFullscreenBtn": [
-      "{this.playerSelector} .ytp-fullscreen-button"
-    ],
-    "playerTooltip": [
-      "{this.playerSelector} .ytp-tooltip"
-    ],
-    "playerRightControlsRight": [
+    playerFullscreenBtn: ["{this.playerSelector} .ytp-fullscreen-button"],
+    playerTooltip: ["{this.playerSelector} .ytp-tooltip"],
+    playerRightControlsRight: [
       ".player-controls-top",
       ".top-row-buttons.ytmusic-player",
       "{this.playerSelector} .ytp-right-controls-right",
-      "{this.playerSelector} .ytp-right-controls"
+      "{this.playerSelector} .ytp-right-controls",
     ],
-    "playerAutoplayToggle": [
-      "{this.playerSelector} .ytp-autonav-toggle-button"
-    ],
-    "playerSettingsBtn": [
+    playerAutoplayToggle: ["{this.playerSelector} .ytp-autonav-toggle-button"],
+    playerSettingsBtn: [
       "{this.playerSelector} .ytp-button.ytp-settings-button",
-      ".player-settings-icon"
+      ".player-settings-icon",
     ],
-    "playerSettingsMenu": [
+    playerSettingsMenu: [
       "{this.playerSelector} .ytp-popup.ytp-settings-menu",
-      ".ytSpecBottomSheetLayoutContainer"
+      ".ytSpecBottomSheetLayoutContainer",
     ],
-    "playerBtnMiniplayer": [
-      "{this.playerSelector} .ytp-miniplayer-button.ytp-button"
+    playerBtnMiniplayer: [
+      "{this.playerSelector} .ytp-miniplayer-button.ytp-button",
     ],
-    "playerBars": [
+    playerBars: [
       "{this.playerSelector} yt-progress-bar-line",
       "#sliderBar > #progressContainer",
       "re-yt-audio-player .re-yt-player-progress-bar",
-      "{this.playerSelector} .ytp-progress-bar"
+      "{this.playerSelector} .ytp-progress-bar",
     ],
-    "playerPlayBars": [
+    playerPlayBars: [
       ".ytp-play-progress",
-      ".ytProgressBarLineProgressBarPlayed"
+      ".ytProgressBarLineProgressBarPlayed",
     ],
-    "playerSettingsMenuItem": [
-      ".ytp-menuitem",
-      "yt-list-item-view-model"
+    playerLoadBars: [
+      ".ytp-play-progress",
+      ".ytProgressBarLineProgressBarPlayed",
     ],
-    "playerVideo": [
-      "video"
-    ],
-    "app": [
-      "ytd-app",
-      "ytm-app",
-      "ytmusic-app"
-    ],
-    "miniplayer": [
-      "YTD-MINIPLAYER"
-    ],
-    "watchContainer": [
+    playerSettingsMenuItem: [".ytp-menuitem", "yt-list-item-view-model"],
+    playerVideo: ["video"],
+    app: ["ytd-app", "ytm-app", "ytmusic-app"],
+    miniplayer: ["YTD-MINIPLAYER"],
+    watchContainer: [
       "YTD-WATCH-FLEXY",
       "YTD-WATCH-GRID",
       "ytm-watch",
-      "ytmusic-player-page"
+      "ytmusic-player-page",
     ],
-    "watchTitleVideo": [
+    watchTitleVideo: [
       "slim-video-information-title",
-      "#title.ytd-watch-metadata"
+      "#title.ytd-watch-metadata",
     ],
-    "watchSecondary": [
+    watchSecondary: [
       "#secondary-inner.ytd-watch-flexy",
       "#side-panel.ytmusic-player-page",
-      "ytd-watch-metadata[is-theater-mode] #related"
+      "ytd-watch-metadata[is-theater-mode] #related",
     ],
-    "watchSecondaryContainer": [
-      "#secondary.ytd-watch-flexy"
+    watchSecondaryContainer: ["#secondary.ytd-watch-flexy"],
+    watchPrimaryContainer: ["#primary.ytd-watch-flexy"],
+    watchSecondaryNormal: [
+      "ytd-watch-flexy[default-two-column-layout]:not([theater]) #secondary-inner",
     ],
-    "watchPrimaryContainer": [
-      "#primary.ytd-watch-flexy"
-    ],
-    "watchSecondaryNormal": [
-      "ytd-watch-flexy[default-two-column-layout]:not([theater]) #secondary-inner"
-    ],
-    "watchSecondaryTheather": [
-      "ytd-watch-metadata[is-theater-mode] #related"
-    ],
-    "watchSecondaryInnerTheather": [
-      "ytd-watch-flexy[theater] #secondary-inner"
-    ],
-    "playerTimeContainer": [
+    watchSecondaryTheather: ["ytd-watch-metadata[is-theater-mode] #related"],
+    watchSecondaryInnerTheather: ["ytd-watch-flexy[theater] #secondary-inner"],
+    playerTimeContainer: [
       "{this.playerSelector} volume-controls",
       "{this.playerSelector} .ytp-time-contents",
-      "{this.playerSelector} .ytwPlayerTimeDisplayTimeSecond"
+      "{this.playerSelector} .ytwPlayerTimeDisplayTimeSecond",
     ],
-    "playerVolumeArea": [
+    playerVolumeArea: [
       "{this.playerSelector} .ytwPlayerTimeDisplayTimeChunks",
       "{this.playerSelector} player-time-display",
       "{this.playerSelector} span.ytp-volume-area",
       "#right-controls.ytmusic-player-bar",
-      ".player-controls-top"
+      ".player-controls-top",
     ],
-    "players": {
-      "player": [
+    players: {
+      player: [
         "#movie_player.html5-video-player",
-        ".skeleton.flexy.html5-video-player"
+        ".skeleton.flexy.html5-video-player",
       ],
-      "preview": [
-        "#inline-preview-player.html5-video-player"
+      preview: ["#inline-preview-player.html5-video-player"],
+      shorts: ["#shorts-player.html5-video-player"],
+      promo: [
+        "ytd-default-promo-panel-renderer-inline-playback-renderer.html5-video-player",
       ],
-      "shorts": [
-        "#shorts-player.html5-video-player"
-      ],
-      "promo": [
-        "ytd-default-promo-panel-renderer-inline-playback-renderer.html5-video-player"
-      ],
-      "channel": [
+      channel: [
         "ytd-channel-video-player-renderer .html5-video-player",
-        "#c4-player"
+        "#c4-player",
       ],
-      "ad": [
-        "#masthead-ad.html5-video-player"
-      ]
+      ad: ["#masthead-ad.html5-video-player"],
     },
-    "timeContainer": [
+    timeContainer: [
       ".YtwPlayerTimeDisplayContent",
       "span.time-info.style-scope.ytmusic-player-bar",
-      "ytd-thumbnail-overlay-time-status-renderer badge-shape div, .ytp-time-display .ytp-time-wrapper"
+      "ytd-thumbnail-overlay-time-status-renderer badge-shape div, .ytp-time-display .ytp-time-wrapper",
     ],
-    "userAvatar": [
-      "ytd-masthead #avatar-btn img[src^=\"http\"]",
-      "#avatar-btn img[src^=\"http\"]",
-      "ytd-topbar-menu-button-renderer img.yt-core-image[src^=\"http\"]"
-    ]
-  }
+    userAvatar: [
+      'ytd-masthead #avatar-btn img[src^="http"]',
+      '#avatar-btn img[src^="http"]',
+      'ytd-topbar-menu-button-renderer img.yt-core-image[src^="http"]',
+    ],
+  },
 }
